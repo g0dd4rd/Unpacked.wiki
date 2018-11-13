@@ -46,5 +46,11 @@ D|---e-f---g---a---b-c-----d-----e--f-----g-----a-----b--c-----d--|
 A|---b-c---d---e-f---g-----a-----b--c-----d-----e--f-----g-----a--|
 E|-f---g---a---b-c---d-----e--f-----g-----a-----b--c-----d-----e--|
 </pre>
+<p>As you can see, some patterns emerged in a form of clusters of notes. The guitar as an instrument that contains quite few of them and it's worth noticing these and take advantage of them. You can see that starting on the zeroth fret, there are notes on all the strings, this pattern repeats on frets five, ten, twelve, seventeen, twenty two and twenty four. Except for the zeroth fret, the others are where you can get those cool sounding harmonics. The more useful pattern though, is the one where the notes create what is called an octave interval. Let's take a look at the low E string and the note e on the D string, second fret, for example. Same goes for every and each note on the fretboard. It's ver well worth to acknowledge, learn and accommodate this pattern to your playing. Once you have learned all the notes and their octaves, you can move on to learn the sharps and flats and their octaves.</p>
+<p>Let's learn the sharp and flat notes on the fretboard:</p>
+<pre>
+0|-01-02----03-04----05-06----07-08-09----10-11----12-13-14----15-16----17-18----19-20-21----22-23----24-|
+e|----f#/gb----g#/ab----a#/bb-------c#/db----d#/eb-------f#/gb----g#/ab----a#/bb-------c#/db----d#/eb----|
+</pre>
 <h3>LIST - Listen, Internalize, Sing, Transcribe</h3>
 <h3>Most common bass lines, melodies and harmonic progressions</h3>
