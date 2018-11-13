@@ -33,7 +33,7 @@
  <li>triplet note - one-trip-let, two-trip-let...</li>
  <li>sixteenth note - one-e-and-a, two-e-and-a...</li>
  <li>thirtysecond note - one-e-and-a-two, two-e-and-a-three...</li>
-<ul>
+</ul>
 <h3>Most common rhythms</h3>
 <h3>Note names on each string and fret</h3>
 <h3>LIST - Listen, Internalize, Sing, Transcribe</h3>
