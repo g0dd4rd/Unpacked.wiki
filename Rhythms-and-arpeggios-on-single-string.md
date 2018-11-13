@@ -4,7 +4,7 @@
 <p>As with any pattern, it's best to start without a metronome, or time constraint in general. First, try to understand the pattern in your head and then try to clap it with your hands, counting the measures aloud. Once you have that down without any mistakes, take your instrument and transcribe the pattern to it. Work slowly and when you feel confident with the pattern at your own tempo, practice along with metronome set at low BPM and work in small increments towards the target tempo and actually even faster to have some headroom during live performance which may cause you to under-perform due to circumstances like stress or technical difficulties.</p>
 <h3>What is a measure, rhythm and note?</h3>
 <h4>Measure</h4>
-<p>Measure, or perhaps more commonly called a bar, is a segment of time corresponding to specific number of beats.</p>
+<p>Measure, or perhaps more commonly called a bar, is a segment of time corresponding to specific number of beats. You can also think of it a as line segment divided to equal parts.</p>
 <h4>Rhythm</h4>
 <p>Rhythm is a regular repeating pattern of notes of particular lengths. It is also the specific instance of a measure.</p>
 <h4>Note</h4>
