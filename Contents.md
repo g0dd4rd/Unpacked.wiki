@@ -1,11 +1,4 @@
-
-<!doctype html>
-<html lang="cs">
-<head>
- <title>Unpacked - Content</title>
-</head>
-<body>
-<h2>Content</h2>
+<h2>Contents</h2>
 <h3>Rhythms and arpeggios on single string</h3>
 <ul>
  <li>How to practice rhythms</li>
@@ -34,4 +27,3 @@
  <li>Combining rhythms, arpeggios and scales</li>
 </ul>
 </body>
-</html>
