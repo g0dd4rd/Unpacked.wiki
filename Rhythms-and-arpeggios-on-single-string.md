@@ -36,5 +36,15 @@
 </ul>
 <h3>Most common rhythms</h3>
 <h3>Note names on each string and fret</h3>
+<p>Sooner or later, knowing the names of the notes on each string will be to your advantage. Even if you can find given note by ear on the neck, it's easier to write to transcribe and transpose. I strongly recommend playing each note on a given string, listening to it and pronouncing its name aloud. The hashtags - # - are pronounced as 'sharp' and the b's - b - are pronounced as 'flat'. Let's start with notes that aren't sharps nor flats. Here are the strings and notes:</p>
+<pre>
+0|-1-2-3-4-5-6-7-8-9-10-11-12-13-14-15-16-17-18-19-20-21-22-23-24-|
+e|-f---g---a---b-c---d-----e--f-----g-----a-----b--c-----d-----e--|
+b|-c---d---e-f---g---a-----b--c-----d-----e--f-----g-----a-----b--|
+g|---a---b-c---d---e-f-----g-----a-----b--c-----d-----e--f-----g--|
+D|---e-f---g---a---b-c-----d-----e--f-----g-----a-----b--c-----d--|
+A|---b-c---d---e-f---g-----a-----b--c-----d-----e--f-----g-----a--|
+E|-f---g---a---b-c---d-----e--f-----g-----a-----b--c-----d-----e--|
+</pre>
 <h3>LIST - Listen, Internalize, Sing, Transcribe</h3>
 <h3>Most common bass lines, melodies and harmonic progressions</h3>
