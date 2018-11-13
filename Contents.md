@@ -9,11 +9,11 @@
 </ul>
 <h3>Scales and intervals on different string sets</h3>
 <ul>
- <li>How to pracitce scales and intervals</li>
+ <li>How to practice scales and intervals</li>
+ <li>Yes, modes</li>
  <li>Scales (natural, harmonic, melodic: major, minor, dominant, half-diminished)</li>
  <li>Scales in intervals (odd groupings, too)</li>
  <li>Harmonizing scales - chord theory, circle of 4ths/5ths - all 12 keys</li>
- <li>Modes</li>
 </ul>
 <h3>Chords, rhythms and arpeggios</h3>
 <ul>
@@ -26,4 +26,3 @@
 <ul>
  <li>Combining rhythms, arpeggios and scales</li>
 </ul>
-</body>
