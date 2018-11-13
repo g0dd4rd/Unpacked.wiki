@@ -27,7 +27,7 @@
 <p>Counting of a rhythm is dictated by the actual note duration value and the tempo, therefore we often count like this:</p>
 <ul>
  <li>whole note - one-e-and-a, which is good for low BPMs</li>
- <li>half note - one-and-two-and, as it was two quarter notes</li>
+ <li>half note - one-and-two-and, as it were two quarter notes</li>
  <li>quarter note - one, two, three, four...</li>
  <li>eighth note - one-and, two-and, three-and, four-and...</li>
  <li>triplet note - one-trip-let, two-trip-let...</li>
