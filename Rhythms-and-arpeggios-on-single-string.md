@@ -5,8 +5,3 @@
  <h3>Most common rhythms</h3>
  <h3>Note names on each string and fret</h3>
  <h3>LIST - Listen, Internalize, Sing, Transcribe</h3>
-<h3>Most common bass lines, melodies and harmonic progressions</h3>
- <h3>Most common rhythms</h3>
- <h3>Note names on each string and fret</h3>
- <h3>LIST - Listen, Internalize, Sing, Transcribe</h3>
- <h3>Most common bass lines, melodies and harmonic progressions</h3>
