@@ -36,21 +36,29 @@
 </ul>
 <h3>Most common rhythms</h3>
 <h3>Note names on each string and fret</h3>
-<p>Sooner or later, knowing the names of the notes on each string will be to your advantage. Even if you can find given note by ear on the neck, it's easier to write to transcribe and transpose. I strongly recommend playing each note on a given string, listening to it and pronouncing its name aloud. The hashtags - # - are pronounced as 'sharp' and the b's - b - are pronounced as 'flat'. Let's start with notes that aren't sharps nor flats. Here are the strings and notes:</p>
+<p>Sooner or later, knowing names of the notes on each string will be to your advantage. Even if you can find given note by ear on the neck, it's easier to write to transcribe and transpose. I strongly recommend playing each note on a given string, listening to it, pronouncing its name aloud and hum or sing it, simply trying to make any sound that will match the pitch of given note.</p> 
+<p>The hashtags - # - are pronounced as 'sharp' and the b's - b - are pronounced as 'flat'. Let's start with notes that aren't sharps nor flats. Here are the strings and notes:</p>
 <pre>
 0|-1-2-3-4-5-6-7-8-9-10-11-12-13-14-15-16-17-18-19-20-21-22-23-24-|
-e|-f---g---a---b-c---d-----e--f-----g-----a-----b--c-----d-----e--|
+e|-f---g---a---b-c---d-----e--f-----g-----a-----b--c-----d-----e--| high
 b|-c---d---e-f---g---a-----b--c-----d-----e--f-----g-----a-----b--|
 g|---a---b-c---d---e-f-----g-----a-----b--c-----d-----e--f-----g--|
 D|---e-f---g---a---b-c-----d-----e--f-----g-----a-----b--c-----d--|
 A|---b-c---d---e-f---g-----a-----b--c-----d-----e--f-----g-----a--|
-E|-f---g---a---b-c---d-----e--f-----g-----a-----b--c-----d-----e--|
+E|-f---g---a---b-c---d-----e--f-----g-----a-----b--c-----d-----e--| low
 </pre>
-<p>As you can see, some patterns emerged in a form of clusters of notes. The guitar as an instrument that contains quite few of them and it's worth noticing these and take advantage of them. You can see that starting on the zeroth fret, there are notes on all the strings, this pattern repeats on frets five, ten, twelve, seventeen, twenty two and twenty four. Except for the zeroth fret, the others are where you can get those cool sounding harmonics. The more useful pattern though, is the one where the notes create what is called an octave interval. Let's take a look at the low E string and the note e on the D string, second fret, for example. Same goes for every and each note on the fretboard. It's ver well worth to acknowledge, learn and accommodate this pattern to your playing. Once you have learned all the notes and their octaves, you can move on to learn the sharps and flats and their octaves.</p>
+<p>As you can see, some patterns emerged in a form of clusters of notes. The guitar is an instrument that contains quite few of them and it's worth noticing these and take advantage of them. You can see that starting on the zeroth fret, there are notes that are not sharp nor flat on all the strings. This pattern repeats on frets five, ten, twelve, seventeen, twenty two and twenty four.</p>
+<p>The more useful pattern though, is the one where the notes create what is called an octave interval. Let's take a look at the low E string and the note e on the D string, second fret, for example. Same goes for every and each note on the fretboard. It's very well worth to acknowledge, learn and accommodate this pattern to your playing. Once you have learned all the notes and their octaves, you can move on to learn the sharps and flats and their octaves.</p>
 <p>Let's learn the sharp and flat notes on the fretboard:</p>
 <pre>
-0|-01-02----03-04----05-06----07-08-09----10-11----12-13-14----15-16----17-18----19-20-21----22-23----24-|
-e|----f#/gb----g#/ab----a#/bb-------c#/db----d#/eb-------f#/gb----g#/ab----a#/bb-------c#/db----d#/eb----|
+0|-01----02----03----04----05-06----07----08----09----10-11----12-13----14----15----16----17-18----19----20----21----22-23----24-|
+e|-------f#/gb-------g#/ab----a#/bb-------------c#/db----d#/eb----------f#/gb-------g#/ab----a#/bb-------------c#/db----d#/eb----| high
+b|-------c#/db-------d#/eb----------f#/gb-------g#/ab----a#/bb----------c#/db-------d#/eb----------f#/gb-------g#/ab----a#/bb----|
+g|-g#/ab-------a#/bb----------c#/db-------d#/eb----------f#/gb----g#/ab-------a#/bb----------c#/db-------d#/eb----------f#/gb----|
+D|-d#/eb-------f#/gb----------g#/ab-------a#/bb----------c#/db----d#/eb-------------f#/gb----g#/ab-------a#/bb----------c#/db----|
+A|-a#/bb-------------c#/db----d#/eb-------------f#/gb----g#/ab----a#/bb-------------c#/db----d#/eb-------------f#/gb----g#/ab----|
+E|-------f#/gb-------g#/ab----a#/bb-------------c#/db----d#/eb----------f#/gb-------g#/ab----a#/bb-------------c#/db----d#/eb----| low
 </pre>
+<p>Another interesting thing one may notice, is that the notes that are not sharp nor flat are like the white keys on the keyboard or piano, and the sharp or flat notes are like the black keys. Each set of the notes, that can also be called pitches, have some interesting relationships that will be explained later in further detail. For now, let's just mention that the 'white keys' can form a natural major or minor scales and their modes, and the 'black keys' can form a pentatonic scale.</p>
 <h3>LIST - Listen, Internalize, Sing, Transcribe</h3>
 <h3>Most common bass lines, melodies and harmonic progressions</h3>
