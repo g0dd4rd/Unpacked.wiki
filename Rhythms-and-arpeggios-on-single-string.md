@@ -60,7 +60,7 @@ A|-a#/bb-------------c#/db----d#/eb-------------f#/gb----g#/ab----a#/bb---------
 E|-------f#/gb-------g#/ab----a#/bb-------------c#/db----d#/eb----------f#/gb-------g#/ab----a#/bb-------------c#/db----d#/eb----| low
 </pre>
 <p>Another interesting thing one may notice, is that the notes that are not sharp nor flat are like the white keys on the keyboard or piano, and the sharp or flat notes are like the black keys. Each set of the notes, that can also be called pitches, have some interesting relationships that will be explained later in further detail. For now, let's just mention that the 'white keys' can form a natural major or minor scales and their modes, and the 'black keys' can form a pentatonic scale.</p>
-<h3>LIST - Listen, Internalize, Sing, Transcribe</h3>
+<h3>LIST - Listen, Internalize, Sing, Transfer</h3>
 <p>The LIST concept is historically a successful one. Maybe not so much these days, when everything is readily available and explained on youtube and the likes and the rumor goes that kids these days may not have well trained ears. Let's take a look at what it is all about.</p>
 <h4>Listen</h4>
 <p>This is probably the fun, or at least the pleasant part. If you want to learn any piece of music, or even a natural language, it's worth listening to the material first. Carefully. Try to recognize howmany and what instruments are playing including vocals and what those instruments play. It doesn't have to be perfect, just try to be more analytical before you start headbanging.</p>
@@ -69,6 +69,6 @@ E|-------f#/gb-------g#/ab----a#/bb-------------c#/db----d#/eb----------f#/gb---
 <h4>Sing</h4>
 <p>In order to verify the previous step, you should be able to sing the given part. If you can sing the melody with high fidelity, that's achievement unlocked.</p>
 <h4>Notice please that we haven't touched the instrument yet. And we should not, until the last part</h4>
-<h4>Transcribe</h4>
+<h4>Transfer</h4>
 <p>Yay, finally!. Alrighty, now grab your guitar and let's sing the notes and find them on the fretboard. It's not cheating if you have given part of the song playing along on repeat, as there're often repeated notes on different strings that have different color.</p>
 <h3>Most common bass lines, melodies and harmonic progressions</h3>
