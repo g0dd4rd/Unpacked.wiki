@@ -1,7 +1,7 @@
 <h2>Rhythms and arpeggios on single string</h2>
 <p>Why rhythms first, you may ask? It's simple - any combination of notes articulated whichever way you'd like to makes no sense without time, without a rhythm. Actually rhythm is implied in just about everything and anything we play and is no less of an importance, as the notes that come with it are a vibration, thus a rhythm themselves.</p>
 <h3>How to practice rhythms</h3>
-<p>As with any pattern, it's best to start without a metronome, or time constraint in general. First, try to understand the pattern in your head and then try to clap it with your hands, counting the measures aloud. Once you have that down without any mistakes, take your instrument and transfer the pattern to it. Work slowly and when you feel confident with the pattern at your own tempo, practice along with metronome set at low BPM and work in small increments towards the target tempo and actually even faster to have some headroom during live performance, which may cause you to under-perform due to circumstances like stress or technical difficulties.</p>
+<p>As with any pattern, it's best to start without a metronome, or time constraint in general. First, try to understand the pattern in your head and then try to clap it with your hands, counting the measures aloud. Once you have that down without any mistakes, take your instrument and transfer the pattern to it. Work slowly and when you feel confident with the pattern at your own tempo, practice along with metronome set at low BPM and work in small increments towards the target tempo and actually even faster to have some headroom during live performance, which may cause you to under-perform due to circumstances like stress or technical difficulties. You should be able to play any rhythmic figure for 1 to 5 minutes with zero mistakes at any given BPM.</p>
 <h3>What is a measure, rhythm and note?</h3>
 <h4>Measure</h4>
 <p>A measure, or perhaps more commonly called a bar, is a segment of time corresponding to specific number of beats. You can also think of it a as line segment divided into equal parts.</p>
@@ -61,7 +61,7 @@ A|---b-c---d---e-f---g-----a-----b--c-----d-----e--f-----g-----a--|
 E|-f---g---a---b-c---d-----e--f-----g-----a-----b--c-----d-----e--| low
 </pre>
 <p>As you can see, some patterns emerged in a form of clusters of notes. The guitar is an instrument that contains quite few of them and it's worth noticing these and take advantage of them. You can see that starting on the zeroth fret, there are notes that are nor sharp nor flat. This pattern repeats on frets five, ten, twelve, seventeen, twenty two and twenty four.</p>
-<p>More useful pattern though, is the one where the notes create what is called an octave interval - an interval where the first and eighth note are the same, but different in pitch. Let's take a look at the low E string and the note e on the D string, second fret, for example. Same goes for every and each note on the fretboard. It's very well worth to acknowledge, learn and accommodate this pattern into your playing. Once you have learned all the notes and their octaves, you can move on to learn the sharps and flats and their octaves.</p>
+<p>More useful pattern though, is the one where the notes create what is called an octave interval - the interval where first and eighth noteis are the same, but different in pitch. Let's take a look at the low E string and the note e on the D string, second fret, for example. Same goes for every and each note on the fretboard. It's very well worth to acknowledge, learn and accommodate this pattern into your playing. Once you have learned all the notes and their octaves, you can move on to learn the sharps and flats and their octaves.</p>
 <p>Let's learn the sharp and flat notes on the fretboard:</p>
 <pre>
 0|-01----02----03----04----05-06----07----08----09----10-11----12-13----14----15----16----17-18----19----20----21----22-23----24-|
@@ -85,3 +85,6 @@ E|-------f#/gb-------g#/ab----a#/bb-------------c#/db----d#/eb----------f#/gb---
 <h4>Transfer</h4>
 <p>Yay, finally!. Alrighty, now grab your guitar and let's sing the notes and find them on the fretboard. It's not cheating if you have given part of the song playing along on repeat, as there're often repeated notes on different strings that have different color.</p>
 <h3>Most common bass lines, melodies and harmonic progressions</h3>
+<h3>Rhythmic workout</h3>
+<p>Here you can find each and every possible combination of note lengths ever. Just kidding. Here are some basic rhythmic exercises and then some more:</p>
+<h3>Resources</h3>
