@@ -2,10 +2,13 @@
 <h3>Rhythms and arpeggios on single string</h3>
 <ul>
  <li>How to practice rhythms</li>
+ <li>What is a measure, rhythm and note?</li>
  <li>Most common rhythms</li>
  <li>Note names on each string and fret</li>
- <li>LIST - Listen, Internalize, Sing, Transcribe</li>
+ <li>LIST - Listen, Internalize, Sing, Transfer</li>
  <li>Most common bass lines, melodies and harmonic progressions</li>
+ <li>Rhythmic workout</li>
+<li>Resources</li>
 </ul>
 <h3>Scales and intervals on different string sets</h3>
 <ul>
