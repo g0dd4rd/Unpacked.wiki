@@ -86,5 +86,34 @@ E|-------f#/gb-------g#/ab----a#/bb-------------c#/db----d#/eb----------f#/gb---
 <p>Yay, finally!. Alrighty, now grab your guitar and let's sing the notes and find them on the fretboard. It's not cheating if you have given part of the song playing along on repeat, as there're often repeated notes on different strings that have different color.</p>
 <h3>Most common bass lines, melodies and harmonic progressions</h3>
 <h3>Rhythmic workout</h3>
-<p>Here you can find each and every possible combination of note lengths ever. Just kidding. Here are some basic rhythmic exercises and then some more:</p>
+<p>Here you can find each and every possible combination of note lengths, ever. Just kidding. Here are some basic rhythmic exercises and then some more:</p>
+<p>These exercises are focused on playing on the down beat. Count loud as quarter notes and play only one beat every measure. Play these exercises on all strings. </p>
+<pre>
+|1 2 3 4 |1 2 3 4 |1 2 3 4 |1 2 3 4 |
+|0~-~-~-~|0~-~-~-~|0~-~-~-~|0~-~-~-~|
+|--0~-~-~|--0~-~-~|--0~-~-~|--0~-~-~|
+|----0~-~|----0~-~|----0~-~|----0~-~|
+|------0~|------0~|------0~|------0~|
+</pre>
+<p>Now, let's combine this exercise into one:</p>
+<pre>
+|1 2 3 4 |1 2 3 4 |1 2 3 4 |1 2 3 4 |
+|0~-~-~-~|--0~-~-~|----0~-~|------0~|
+</pre>
+<p>Do not forget to practice with metronome towards the target tempo once you can do these two exercises for 1-5 minutes in a row at your own tempo. Next few exercises will be very similar, but with more rhythmic subdivisions.</p>
+<p>These exercises are focused on playing on the up beat. Count loud as eighth notes and play these on all strings.</p>
+<pre>
+|1&2&3&4&|1&2&3&4&|1&2&3&4&|1&2&3&4&|
+|-0~~~~~~|-0~~~~~~|-0~~~~~~|-0~~~~~~|
+|---0~~~~|---0~~~~|---0~~~~|---0~~~~|
+|-----0~~|-----0~~|-----0~~|-----0~~|
+|-------0|-------0|-------0|-------0|
+</pre>
+<p>Again, let's combine the exercise above into one:</p>
+<pre>
+|1&2&3&4&|1&2&3&4&|1&2&3&4&|1&2&3&4&|
+|-0~~~~~~|---0~~~~|-----0~~|-------0|
+</pre>
 <h3>Resources</h3>
+<p><a href="http://www.learningjazzstandards.com">Learning Jazz Standards</a></p>
+<p><a href="http://songanalyzer.dredwerkz.cz">Songanalyzer</a></p>
