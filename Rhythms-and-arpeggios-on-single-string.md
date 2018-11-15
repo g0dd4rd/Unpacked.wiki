@@ -86,34 +86,78 @@ E|-------f#/gb-------g#/ab----a#/bb-------------c#/db----d#/eb----------f#/gb---
 <p>Yay, finally!. Alrighty, now grab your guitar and let's sing the notes and find them on the fretboard. It's not cheating if you have given part of the song playing along on repeat, as there're often repeated notes on different strings that have different color.</p>
 <h3>Most common bass lines, melodies and harmonic progressions</h3>
 <h3>Rhythmic workout</h3>
-<p>Here you can find each and every possible combination of note lengths, ever. Just kidding. Here are some basic rhythmic exercises and then some more:</p>
-<p>These exercises are focused on playing on the down beat. Count loud as quarter notes and play only one beat every measure. Play these exercises on all strings. </p>
+<p>Here you can find each and every possible combination of note lengths, ever. Just kidding.</p>
+<p>These exercises are focused on playing on the down beat. Count loud as quarter notes and play only one beat every measure. Count even while you are playing these with a metronome - counting shifts you from the reactive domain to proactive domain where you actually (co)create things. Play these exercises on all strings.</p>
+<h4>Quarter notes</h4>
 <pre>
-|1 2 3 4 |1 2 3 4 |1 2 3 4 |1 2 3 4 |
-|0~-~-~-~|0~-~-~-~|0~-~-~-~|0~-~-~-~|
-|--0~-~-~|--0~-~-~|--0~-~-~|--0~-~-~|
-|----0~-~|----0~-~|----0~-~|----0~-~|
-|------0~|------0~|------0~|------0~|
+|1-2-3-4-|1-2-3-4-|1-2-3-4-|1-2-3-4-|
+|0~~~~~~~|0~~~~~~~|0~~~~~~~|0~~~~~~~| start on the first beat every bar
+|~~0~~~~~|~~0~~~~~|~~0~~~~~|~~0~~~~~| start on the second beat every 
+|----0~~~|~~~~0~~~|~~~~0~~~|~~~~0~~~| start on the third beat every bar
+|------0~|~~~~~~0~|~~~~~~0~|~~~~~~0~| start on the fourth beat every bar
+|0~0~0~0~|0~0~0~0~|0~0~0~0~|0~0~0~0~| play each beat straight, one after another
 </pre>
-<p>Now, let's combine this exercise into one:</p>
+<p>Now, let's combine these exercises into one:</p>
 <pre>
-|1 2 3 4 |1 2 3 4 |1 2 3 4 |1 2 3 4 |
-|0~-~-~-~|--0~-~-~|----0~-~|------0~|
+|1-2-3-4-|1-2-3-4-|1-2-3-4-|1-2-3-4-|
+|0~~~~~~~|~~0~~~~~|~~~~0~~~|~~~~~~0~| start on different beat in each bar
 </pre>
+<p><b>Tip:</b> start to count in reverse - go from 4th to 1st beat, playing the same patterns.</p>
 <p>Do not forget to practice with metronome towards the target tempo once you can do these two exercises for 1-5 minutes in a row at your own tempo. Next few exercises will be very similar, but with more rhythmic subdivisions.</p>
+<h4>Eighth notes</h4>
 <p>These exercises are focused on playing on the up beat. Count loud as eighth notes and play these on all strings.</p>
 <pre>
-|1&2&3&4&|1&2&3&4&|1&2&3&4&|1&2&3&4&|
-|-0~~~~~~|-0~~~~~~|-0~~~~~~|-0~~~~~~|
-|---0~~~~|---0~~~~|---0~~~~|---0~~~~|
-|-----0~~|-----0~~|-----0~~|-----0~~|
-|-------0|-------0|-------0|-------0|
+|1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&|
+|--0~~~~~~~~~~~~|~~0~~~~~~~~~~~~|~~0~~~~~~~~~~~~|~~0~~~~~~~~~~~~| start on the -and of one
+|------0~~~~~~~~|~~~~~~0~~~~~~~~|~~~~~~0~~~~~~~~|~~~~~~0~~~~~~~~| start on the -and of two
+|----------0~~~~|~~~~~~~~~~0~~~~|~~~~~~~~~~0~~~~|~~~~~~~~~~0~~~~| start on the -and of three
+|--------------0|~~~~~~~~~~~~~~0|~~~~~~~~~~~~~~0|~~~~~~~~~~~~~~0| start on the -and of four
+|0-0-0-0-0-0-0-0|0-0-0-0-0-0-0-0|0-0-0-0-0-0-0-0|0-0-0-0-0-0-0-0| play straight eighth notes
 </pre>
-<p>Again, let's combine the exercise above into one:</p>
+<p>Again, let's combine the exercises above into one:</p>
 <pre>
-|1&2&3&4&|1&2&3&4&|1&2&3&4&|1&2&3&4&|
-|-0~~~~~~|---0~~~~|-----0~~|-------0|
+|1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&|
+|--0~~~~~~~~~~~~|~~~~~0~~~~~~~~~|~~~~~~~~~~0~~~~|~~~~~~~~~~~~~~0| start on the -and of different beat in each bar
+|0~~~~~~~~~~~~~~|~~0~~~~~~~~~~~~|~~~~0~~~~~~~~~~|~~~~~~0~~~~~~~~| play every single eighth note, starting on different subdivision every bar
+|~~~~~~~~0~~~~~~|~~~~~~~~~~0~~~~|~~~~~~~~~~~~0~~|~~~~~~~~~~~~~~0|
 </pre>
+<p>Apply the same tip as with the quarter note exercises.</p>
+<p><b>Tip:</b> displace the eight notes in one or more bars to create interesting rhythmic figures.</p>
+<h4>Triplets</h4>
+<p>Next subdivision we're going to practice is triplets. Triplets are perceived as something special, when they really are not. They just divide one beat into three parts.</p>
+<pre>
+|1-e-&-2-e-&-3-e-&-4-e-&|1-e-&-2-e-&-3-e-&-4-e-&|1-e-&-2-e-&-3-e-&-4-e-&|1-e-&-2-e-&-3-e-&-4-e-&|
+|0~0~0~~~~~~~~~~~~~~~~~~|0~0~0~~~~~~~~~~~~~~~~~~|0~0~0~~~~~~~~~~~~~~~~~~|0~0~0~~~~~~~~~~~~~~~~~~| start on the first beat every bar
+|------0~0~0~~~~~~~~~~~~|------0~0~0~~~~~~~~~~~~|------0~0~0~~~~~~~~~~~~|------0~0~0~~~~~~~~~~~~| start on the second beat every bar
+|------------0~0~0~~~~~~|------------0~0~0~~~~~~|------------0~0~0~~~~~~|------------0~0~0~~~~~~| start on the third beat every bar
+|------------------0~0~0|------------------0~0~0|------------------0~0~0|------------------0~0~0| start on the fourth beat every bar
+|0~0~0-0~0~0-0~0~0-0~0~0|0~0~0-0~0~0-0~0~0-0~0~0|0~0~0-0~0~0-0~0~0-0~0~0|0~0~0-0~0~0-0~0~0-0~0~0| play the triplets on every beat in a bar
+</pre>
+<p>The exercises above could be a bit more challenging, as they require you to speed up your picking hand bit more than eighth notes, for example. To add to to the challenge though, let's do some basic accenting</p>
+<pre>
+|1-e-&-2-e-&-3-e-&-4-e-&|1-e-&-2-e-&-3-e-&-4-e-&|1-e-&-2-e-&-3-e-&-4-e-&|1-e-&-2-e-&-3-e-&-4-e-&|
+|0~~~~------------------|0~~~~------------------|0~~~~------------------|0~~~~------------------| play just the first third of a triplet on the first beat every bar
+|--0~-------------------|--0~-------------------|--0~-------------------|--0~-------------------| play just the second third of a triplet on the first beat every bar
+|----0------------------|----0------------------|----0------------------|----0------------------| play just the third third of a triplet on the first beat every bar
+</pre>
+<p>Hard? Take your time, these are absolutely worth it. Once you are done with the accents on the first beat, shift them to rest of the beats in the bar and then apply all the previous tips, if possible.</p>
+<p>Just when you think things cannot get harder, the next level comes down at you. Check out the next set of exercises.</p>
+<pre>
+|1-e-&-2-e-&-3-e-&-4-e-&|1-e-&-2-e-&-3-e-&-4-e-&|1-e-&-2-e-&-3-e-&-4-e-&|1-e-&-2-e-&-3-e-&-4-e-&|
+|0~0--------------------|0~0--------------------|0~0--------------------|0~0--------------------| play the first and second third of a triplet on the first beat every bar
+|--0~0------------------|--0~0------------------|--0~0------------------|--0~0------------------| play the second and third third of a triplet on the first beat every bar
+|0~~~0------------------|0~~~0------------------|0~~~0------------------|0~~~0------------------| play the first and third third of a triplet on the first beat every bar
+</pre>
+<p>Again, once you done with the first beat, shift the same exercises to the remaining beats. Let's combine all these triplet-based exercises together in the next set of exercises.</p>
+<pre>
+|1-e-&-2-e-&-3-e-&-4-e-&|1-e-&-2-e-&-3-e-&-4-e-&|1-e-&-2-e-&-3-e-&-4-e-&|1-e-&-2-e-&-3-e-&-4-e-&|
+|0~0~0------------------|------0~0~0------------|------------0~0~0------|------------------0~0~0| play the triplet on different beat every bar
+|0~~~~------------------|--0~~------------------|----0~-----------------|0~0~0------------------| play the accent in different parts of the triplet every bar
+|0~0--------------------|--0~0------------------|0~~~0------------------|--0~~~0----------------| play the accents in different parts of the triplet and beats every bar
+|--0~0~0----------------|----0~0----------------|
+</pre>
+<p>After you finish these three exercises above, again apply all the previous tips, if possible.</p>
+<h4>Sixteenth notes</h4>
 <h3>Resources</h3>
 <p><a href="http://www.learningjazzstandards.com">Learning Jazz Standards</a></p>
 <p><a href="http://songanalyzer.dredwerkz.cz">Songanalyzer</a></p>
