@@ -1,7 +1,7 @@
 <h2>Rhythms and arpeggios on single string</h2>
 <p>Why rhythms first, you may ask? It's simple - any combination of notes articulated whichever way you'd like to makes no sense without time, without a rhythm. Actually rhythm is implied in just about everything and anything we play and is no less of an importance, as the notes that come with it are a vibration, thus a rhythm themselves.</p>
 <h3>How to practice rhythms</h3>
-<p>As with any pattern, it's best to start without a metronome, or time constraint in general. First, try to understand the pattern in your head and then try to clap it with your hands, counting the measures aloud. Once you have that down without any mistakes, take your instrument and transfer the pattern to it. Work slowly and when you feel confident with the pattern at your own tempo, practice along with metronome set at low BPM and work in small increments towards the target tempo and actually even faster to have some headroom during live performance, which may cause you to under-perform due to circumstances like stress or technical difficulties. You should be able to play any rhythmic figure for 1 to 5 minutes with zero mistakes at any given BPM.</p>
+<p>As with any pattern, it's best to start without a metronome, or time constraint in general. First, try to understand the pattern in your head and then try to clap or tap it with your hands, counting the beats aloud. Clapping will also warm up your hands, which is good for playing on your instrument. Once you have that down without any mistakes, take your instrument and transfer the pattern to it. I recommend you to record each part of the process. Work slowly and when you feel confident with the pattern at your own tempo, practice along with metronome set at low BPM and work in small increments towards the target tempo and actually even like 30% beyond it to have some headroom during live performance, which may cause you to under-perform due to circumstances like stress or technical difficulties. You should be able to play any rhythmic figure for 1 to 5 minutes with zero mistakes at any given BPM. Listen or watch the recording, find, analyze, isolate and correct the problematic part.</p>
 <h3>What is a measure, rhythm and note?</h3>
 <h4>Measure</h4>
 <p>A measure, or perhaps more commonly called a bar, is a segment of time corresponding to specific number of beats. You can also think of it a as line segment divided into equal parts.</p>
@@ -25,6 +25,7 @@
  <li>&#x1D13F;&nbsp; sixteenth rest</li>
  <li>&#x1D162;&nbsp; thirtysecond note - lasting one fifth of a beat</li>
  <li>&#x1D140;&nbsp; thirtysecond rest</li>
+ <li>. dot - dot prolongs length of the actual note by half of its duration</li>
 </ul>
 <p>For each of the note lengths, there's a corresponding silent note called a rest, where no actual note is produced. Silence. Silence is sometimes called the thirteenth note in music.</p>
 <h4>Time signature</h4>
@@ -45,6 +46,7 @@
  <li>&#x1D13F;&nbsp; sixteenth rest</li>
  <li>&#x1D162;&nbsp; thirtysecond note - one-e-and-a-two, two-e-and-a-three...</li>
  <li>&#x1D140;&nbsp; thirtysecond rest</li>
+ <li>. dot - depends on the actual note length</li>
 </ul>
 <h3>Most common rhythms</h3>
 <h3>Note names on each string and fret</h3>
@@ -81,7 +83,7 @@ E|-------f#/gb-------g#/ab----a#/bb-------------c#/db----d#/eb----------f#/gb---
 <p>Whatever part and instrument you are trying to learn, internalize it. That takes actually remembering that part and being able to recall it at any given moment. Usually the most memorable part, that can also be used for reconstructing rest of the song on a given instrument, is the melody. Melody are the actual notes and implies also rhythm.</p>
 <h4>Sing</h4>
 <p>In order to verify the previous step, you should be able to sing the given part. If you can sing the melody with high fidelity, that's achievement unlocked.</p>
-<h4>Notice please that we haven't touched the instrument yet. And we should not, until the last part</h4>
+<h4>Notice please that we haven't touched the instrument yet. And we should not, until the last part.</h4>
 <h4>Transfer</h4>
 <p>Yay, finally!. Alrighty, now grab your guitar and let's sing the notes and find them on the fretboard. It's not cheating if you have given part of the song playing along on repeat, as there're often repeated notes on different strings that have different color.</p>
 <h3>Most common bass lines, melodies and harmonic progressions</h3>
@@ -158,6 +160,34 @@ E|-------f#/gb-------g#/ab----a#/bb-------------c#/db----d#/eb----------f#/gb---
 </pre>
 <p>After you finish these three exercises above, again apply all the previous tips, if possible.</p>
 <h4>Sixteenth notes</h4>
+<p>These present even finer subdivision of time and are often crucial for rhythmical freedom.</p>
+<pre>
+|1-e-&-a-2-e-&-a-3-e-&-a-4-e-&-a|1-e-&-a-2-e-&-a-3-e-&-a-4-e-&-a|1-e-&-a-2-e-&-a-3-e-&-a-4-e-&-a|1-e-&-a-2-e-&-a-3-e-&-a-4-e-&-a|
+|0~0~0~0~0~0~0~0~0~0~0~0~0~0~0~0|0~0~0~0~0~0~0~0~0~0~0~0~0~0~0~0|0~0~0~0~0~0~0~0~0~0~0~0~0~0~0~0|0~0~0~0~0~0~0~0~0~0~0~0~0~0~0~0| play straight sixteenth notes every bar
+|0~0~0~0~-----------------------|0~0~0~0~-----------------------|0~0~0~0~-----------------------|0~0~0~0~-----------------------| start on the first beat every bar
+|--------0~0~0~0~---------------|--------0~0~0~0~---------------|--------0~0~0~0~---------------|--------0~0~0~0~---------------| start on the second beat every bar
+|----------------0~0~0~0--------|----------------0~0~0~0--------|----------------0~0~0~0--------|----------------0~0~0~0--------| start on the third beat every bar
+|------------------------0~0~0~0|------------------------0~0~0~0|------------------------0~0~0~0|------------------------0~0~0~0| start on the fourth beat every bar
+</pre>
+<p>The following are basic sixteenth notes possibilites that you should learn to pronounce.</p>
+<pre>
+|1-e-&-a-2-e-&-a-3-e-&-a-4-e-&-a|1-e-&-a-2-e-&-a-3-e-&-a-4-e-&-a|1-e-&-a-2-e-&-a-3-e-&-a-4-e-&-a|1-e-&-a-2-e-&-a-3-e-&-a-4-e-&-a|
+|0~~~~~~------------------------|0~~~~~~------------------------|0~~~~~~------------------------|0~~~~~~------------------------| start on the first fourth of the first beat every bar
+|--0~~~~------------------------|--0~~~~------------------------|--0~~~~------------------------|--0~~~~------------------------| start on the second fourth of the first beat every bar
+|----0~~------------------------|----0~~------------------------|----0~~------------------------|----0~~------------------------| start on the third fourth of the first beat every bar
+|------0~-----------------------|------0~-----------------------|------0~-----------------------|------0~-----------------------| start on the fourth fourth of the first beat every bar 
+|0~0~~~~------------------------|0~0~~~~------------------------|0~0~~~~------------------------|0~0~~~~------------------------| play first and second fourths of the first beat every bar
+|--0~0~~------------------------|--0~0~~------------------------|--0~0~~------------------------|--0~0~~------------------------| play second and third fourths of the first beat every bar
+|----0~0~-----------------------|----0~0~-----------------------|----0~0~-----------------------|----0~0~-----------------------| play third and fourth fourths of the first beat every bar
+|0~~~0~~------------------------|0~~~0~~------------------------|0~~~0~~------------------------|0~~~0~~------------------------| play the first and third fourths of the first beat every bar
+|--0~~~0~-----------------------|--0~~~0~-----------------------|--0~~~0~-----------------------|--0~~~0~-----------------------| play the second and fourth fourths of the first beat every bar
+|0~~~~~0~-----------------------|0~~~~~0~-----------------------|0~~~~~0~-----------------------|0~~~~~0~-----------------------| play the first and fourth fourths of the first beat every bar
+|0~0~0~~------------------------|0~0~0~~------------------------|0~0~0~~------------------------|0~0~0~~------------------------| play the first three fourths of the first beat every bar
+|--0~0~0~-----------------------|--0~0~0~-----------------------|--0~0~0~-----------------------|--0~0~0~-----------------------| play the second three fourths of the first beat every bar
+|0~0~~~0~-----------------------|0~0~~~0~-----------------------|0~0~~~0~-----------------------|0~0~~~0~-----------------------| play the first, second and fourth fourths of the first beat every bar
+|0~~~0~0~-----------------------|0~~~0~0~-----------------------|0~~~0~0~-----------------------|0~~~0~0~-----------------------| play the first, third and fourth fourths of the first beat every bar
+</pre>
+<p>Once you done with the first beat, shift the same exercises to the remaining beats. Even better, cross the beat boundaries.</p>
 <h3>Resources</h3>
 <p><a href="http://www.learningjazzstandards.com">Learning Jazz Standards</a></p>
 <p><a href="http://songanalyzer.dredwerkz.cz">Songanalyzer</a></p>
