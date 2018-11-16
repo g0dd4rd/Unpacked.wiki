@@ -49,6 +49,37 @@
  <li>. dot - depends on the actual note length</li>
 </ul>
 <h3>Most common rhythms</h3>
+<p>There are many genres of music, mostly identified by the rhythms they use. Rhythms and tempos often reflect the pace of life in a given culture. Following is a list of the most common and recognizable rhythms per country, or rather to say, a culture. This list is far from exhaustive, rather it is just illustrative.</p>
+<h4>Reggae</h4>
+<pre>
+ |1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&| how to count
+ |_.v   v   v   v|_.v   v   v   v|_.v   v   v   v|_.v   v   v   v| _ is downstroke, v is upstroke
+E|5.5---5---5---5|3.3---3---3---3|3.3---3---3---3|5.5---5---5---5| the actual string and fret
+E|a.a---a---a---a|g.g---g---g---g|a.a---a---a---a|g.g---g---g---g| string and notes produced
+</pre>
+<h4>Blues</h4>
+<p>This is often called 'blues shuffle'.</p>
+<pre>
+ |1-e-&-2-e-&-3-e-&-4-e-&|1-e-&-2-e-&-3-e-&-4-e-&|1-e-&-2-e-&-3-e-&-4-e-&|1-e-&-2-e-&-3-e-&-4-e-&| how to count
+ |_.  v _.  v _.  v _.  v|_.  v _.  v _.  v _.  v|_.  v _.  v _.  v _.  v|_.  v _.  v _.  v _.  v| _ is downstroke, v is upstroke
+E|5.--5-5.--5-5.--5-5.--5|-----------------------|5.--5-5.--5-5.--5-5.--5|-----------------------| the actual string and fret
+A|-----------------------|5.--5-5.--5-5.--5-5.--5|-----------------------|5.--5-5.--5-5.--5-5.--5| 
+E|a.--a-a.--a-a.--a-a.--a|-----------------------|a.--a-a.--a-a.--a-a.--a|-----------------------| string and notes produced
+A|-----------------------|d.--d-d.--d-d.--d-d.--d|-----------------------|d.--d-d.--d-d.--d-d.--d| 
+</pre>
+<h4>Country</h4>
+<p>Rhythmic patterns in country are often song-specific.</p>
+<pre>
+ |1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&| how to count
+ |>   >          |>   >          |>   >          |>   >          | > is accent - the note is played stronger
+ |_   _ v _   _ v|_   _ v _   _ v|_   _ v _   _ v|_   _ v _   _ v| _ is downstroke, v is upstroke
+A|3---3-3-3---3-3|3---3-3-3---3-3|---------------|---------------| the actual string and fret
+D|---------------|---------------|5---5-5-5---5-5|5---5-5-5---5-5| 
+A|c---c-c-c---c-c|c---c-c-c---c-c|---------------|---------------| string and notes produced
+D|---------------|---------------|g---g-g-g---g-g|g---g-g-g---g-g|
+</pre>
+<h4>Disco</h4>
+<p>Yes, you read it right - disco.</p>
 <h3>Note names on each string and fret</h3>
 <p>Sooner or later, knowing names of the notes on each string will be to your advantage. Even if you can find given note by ear on the fretbaord, it's easier to transcribe and transpose music with this part of language of musical theory. You will find it easier to discuss music with musicians with a at least a basic knowledge of music theory.</p>
 <p>I strongly recommend playing each note on a given string, listening to it first, then play it again pronouncing its name aloud and hum or sing it, simply trying to make any sound that will match the pitch of given note the third time you play it.</p> 
