@@ -115,6 +115,66 @@ A|e-------e---------------e-e-e-e| string and notes produced
 E|3---p-3-p---p--|3---p-3-p-3-p--|3---p-3-p---p--|3---p-3-p-3-p--| the actual string and fret, p for pause/rest
 E|g---p-g-p---p--|g---p-g-p-g-p--|g---p-g-p---p--|g---p-g-p-g-p--| string and notes produced
 </pre>
+<h4>Ballads</h4>
+<p>Ballad requires you to listen what is going on around you to create appropriate atmosphere.</p>
+<pre>
+ |1-2-3-4-|1-2-3-4-|1-2-3-4-|1-2-3-4-| how to count
+ |_ _ _ _ |_ _ _ _ |_ _ _ _ |_ _ _ _ | _ is downstroke, v is upstroke
+A|5-5-5-5-|5-5-5-5-|5-5-5-5-|5-5-5-5-| the actual string and fret, p for pause/rest
+A|d-d-d-d-|d-d-d-d-|d-d-d-d-|d-d-d-d-| string and notes produced
+</pre>
+<h4>Dixie</h4>
+<p>Try to create that banjo vibe typical for dixieland.</p>
+<pre>
+ |1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&| how to count
+ |_   _ v   v _  |_   _ v   v _  |_   _ v   v _  |_   _ v   v _  | _ is downstroke, v is upstroke
+E|3---3.3-p-3-3--|3---3.3-p-3-3--|3---3.3-p-3-3--|3---3.3-p-3-3--| the actual string and fret, p for pause/rest
+E|g---g.g-p-g-g--|g---g.g-p-g-g--|g---g.g-p-g-g--|g---g.g-p-g-g--| string and notes produced
+</pre>
+<h4>Afoxe - Latin</h4>
+<pre>
+ |1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&| how to count
+ |_   _ v _   _  |_   _ v _ v _  |_   _ v _   _  |_   _ v _ v _  | _ is downstroke, v is upstroke
+A|5---5-5-5---5--|5---5-5-5-5-5--|5---5-5-5---5--|5---5-5-5-5-5--| the actual string and fret, p for pause/rest
+A|d---d-d-d---d--|d---d-d-d-d-d--|d---d-d-d---d--|d---d-d-d-d-d--| string and notes produced
+</pre>
+<h4>Afro-cuban</h4>
+<pre>
+ |1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&| how to count
+ |_ v _ v _ v _ v|_ v _ v _ v _ v|_ v _ v _ v _ v|_ v _ v _ v _ v| _ is downstroke, v is upstroke
+ |  >     > > >  |  >     > > >  |  >     > > >  |  >     > > >  | accents
+A|5-5-5-5-5-5-5-5|5-5-5-5-5-5-5-5|5-5-5-5-5-5-5-5|5-5-5-5-5-5-5-5| the actual string and fret, p for pause/rest
+A|d-d-d-d-d-d-d-d|d-d-d-d-d-d-d-d|d-d-d-d-d-d-d-d|d-d-d-d-d-d-d-d| string and notes produced
+</pre>
+<h4>Baion - Brazil</h4>
+<pre>
+ |1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&| how to count
+ |_   _ v _   _ v|_   _ v _   _ v|_   _ v _   _ v|_   _ v _   _ v| _ is downstroke, v is upstroke
+E|3---3-3-3---3-3|3---3-3-3---3-3|3---3-3-3---3-3|3---3-3-3---3-3| the actual string and fret, p for pause/rest
+E|g---g-g-g---g-g|g---g-g-g---g-g|g---g-g-g---g-g|g---g-g-g---g-g| string and notes produced
+</pre>
+<h4>Beguine</h4>
+<pre>
+ |1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&| how to count
+ |_ v   v _ v _ v|_ v   v _ v _ v|_ v   v _ v _ v|_ v   v _ v _ v| _ is downstroke, v is upstroke
+A|3-3---3-3-3-3-3|3-3---3-3-3-3-3|3-3---3-3-3-3-3|3-3---3-3-3-3-3| the actual string and fret, p for pause/rest
+A|c-c---c-c-c-c-c|c-c---c-c-c-c-c|c-c---c-c-c-c-c|c-c---c-c-c-c-c| string and notes produced
+</pre>
+<h4>Bolero</h4>
+<pre>
+ |1-e-&-a-2-e-&-a-3-e-&-a-4-e&-a|1-e-&-a-2-e-&-a-3-e-&-a-4-e&-a| how to count
+ |_   _ v _   v   _   v   _  v  |_   _ v _   v   _   v   _  v  | _ is downstroke, v is upstroke
+A|3---3-3-3---3---3---3---3--3--|3---3-3-3---3---3---3---3--3--| the actual string and fret, p for pause/rest
+A|c---c-c-c---c---c---c---c--c--|c---c-c-c---c---c---c---c--c--| string and notes produced
+</pre>
+<h4>Bossa nova - Brazil</h4>
+<pre>
+ |1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&| how to count
+ |_     v     _  |    _     v    |_     v     _  |    _     v    | _ is downstroke, v is upstroke
+E|1-p-p-1-p---1-p|p---1-p-p-1-p--|1-p-p-1-p---1-p|p---1-p-p-1-p--| the actual string and fret, p for pause/rest
+E|f-p-p-f-p---f-p|p---f-p-p-f-p--|f-p-p-f-p---f-p|p---f-p-p-f-p--| string and notes produced
+</pre>
+<h4>Bossa nova 5/4</h4>
 <h3>Note names on each string and fret</h3>
 <p>Sooner or later, knowing names of the notes on each string will be to your advantage. Even if you can find given note by ear on the fretbaord, it's easier to transcribe and transpose music with this part of language of musical theory. You will find it easier to discuss music with musicians with a at least a basic knowledge of music theory.</p>
 <p>I strongly recommend playing each note on a given string, listening to it first, then play it again pronouncing its name aloud and hum or sing it, simply trying to make any sound that will match the pitch of given note the third time you play it.</p> 
