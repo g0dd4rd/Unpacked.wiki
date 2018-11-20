@@ -219,6 +219,27 @@ E|a-a-a---a---a-a|a-a-a---a---a--|a-a-a---a---a-a|a-a-a---a---a--| string and no
 A|5---5---p---5-5|p---5-5-p---5-5|5---5---p---5-5|p---5-5-p---5-5| the actual string and fret, p for pause/rest
 A|d---d---p---d-d|p---d-d-p---d-d|d---d---p---d-d|p---d-d-p---d-d| string and notes produced
 </pre>
+<h4>Charanga (Pachanga)</h4>
+<pre>
+ |1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&| how to count
+ |_   _   _   _ v|_   _ v _   _ v|_   _   _   _ v|_   _ v _   _ v| _ is downstroke, v is upstroke
+A|5---5---5---5-5|5---5-5-5---5-5|5---5---5---5-5|5---5-5-5---5-5| the actual string and fret, p for pause/rest
+A|d---d---d---d-d|d---d-d-d---d-d|d---d---d---d-d|d---d-d-d---d-d| string and notes produced
+</pre>
+<h4>Choro - Rio</h4>
+<pre>
+ |1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&| how to count
+ |_.    v _.    v|_.    v _.    v|_.    v _.    v|_.    v _.    v| _ is downstroke, v is upstroke, . is prolonged duration by half
+E|0.----0-0.----0|0.----0-0.----0|0.----0-0.----0|0.----0-0.----0| the actual string and fret, p for pause/rest
+E|e.----e-e.----e|e.----e-e.----e|e.----e-e.----e|e.----e-e.----e| string and notes produced
+</pre>
+<h4>Comparsa - Cuba</h4>
+<pre>
+ |1-e-&-a-2-e-&-a-3-e-&-a-4-e-&-a|1-e-&-a-2-e-&-a-3-e-&-a-4-e-&-a| how to count
+ |_.    v _   v   _.    v _   v  |_.    v _   v   _.    v _   v  | _ is downstroke, v is upstroke, . is prolonged duration by half
+E|1.----1-1---1---1.----1-1---1--|1.----1-1---1---1.----1-1---1--| the actual string and fret, p for pause/rest
+E|f.----f-f---f---f.----f-f---f--|f.----f-f---f---f.----f-f---f--| string and notes produced
+</pre>
 <h3>Note names on each string and fret</h3>
 <p>Sooner or later, knowing names of the notes on each string will be to your advantage. Even if you can find given note by ear on the fretbaord, it's easier to transcribe and transpose music with this part of language of musical theory. You will find it easier to discuss music with musicians with a at least a basic knowledge of music theory.</p>
 <p>I strongly recommend playing each note on a given string, listening to it first, then play it again pronouncing its name aloud and hum or sing it, simply trying to make any sound that will match the pitch of given note the third time you play it.</p> 
