@@ -421,6 +421,112 @@ E|a---a---a---a--|a---a---a---a--|a---a---a---a--|a---a---a---a--| string and no
 </pre>
 <h4>Bunny hop</h4>
 <pre>
+ |1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&| how to count
+ |_   _ v _   _ v|               |               |_   _   _      | _ is downstroke, v is upstroke, . is prolonged duration by half
+ |>       >      |               |               |>   >   >      | accents
+E|3---3.3-3---3.3|p--------------|p--------------|3---3---3---p--| the actual string and fret, p for pause/rest
+E|g---g-g-g---g.g|p--------------|p--------------|g---g---g---p--| string and notes produced
+</pre>
+<h4>Charleston</h4>
+<pre>
+ |1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&| how to count
+ |_     v        |_     v        |_     v        |_     v        | _ is downstroke, v is upstroke, . is prolonged duration by half
+A|3---p-3-p------|3---p-3-p------|3---p-3-p------|3---p-3-p------| the actual string and fret, p for pause/rest
+A|c---p-c-p------|c---p-c-p------|c---p-c-p------|c---p-c-p------| string and notes produced
+</pre>
+<h4>Greek</h4>
+<p>This a first 7/8 rhythm, thus the 8/8 is missing.</p>
+<pre>
+ |1-&-2-&-3-&-4|1-&-2-&-3-&-4|1-&-2-&-3-&-4|1-&-2-&-3-&-4| how to count
+ |_ _ _ _ _ _ _|_ _ _ _ _ _ _|_ _ _ _ _ _ _|_ _ _ _ _ _ _| _ is downstroke, v is upstroke, . is prolonged duration by half
+ |>     >   >  |>     >   >  |>     >   >  |>     >   >  | accents
+A|2-2-2-2-2-2-2|2-2-2-2-2-2-2|2-2-2-2-2-2-2|2-2-2-2-2-2-2| the actual string and fret, p for pause/rest
+A|b-b-b-b-b-b-b|b-b-b-b-b-b-b|b-b-b-b-b-b-b|b-b-b-b-b-b-b| string and notes produced
+</pre>
+<h4>Hora</h4>
+<pre>
+ |1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&| how to count
+ |_   _ v   v _  |_   _ v   v _  |_   _ v   v _  |_   _ v   v _  | _ is downstroke, v is upstroke, . is prolonged duration by half
+ |>              |>              |>              |>              | accents
+E|0---0-0-p-0-0--|5---5-5-p-5-5--|0---0-0-p-0-0--|5---5-5-p-5-5--| the actual string and fret, p for pause/rest
+E|e---e-e-p-e-e--|a---a-a-p-a-a--|e---e-e-p-e-e--|a---a-a-p-a-a--| string and notes produced
+</pre>
+<h4>Irish jig</h4>
+<pre>
+ |1-&-2-&-3-&|1-&-2-&-3-&|1-&-2-&-3-&|1-&-2-&-3-&| how to count
+ |_   _ _ _ _|_   _ _ _ _|_   _ _ _ _|_   _ _ _ _| _ is downstroke, v is upstroke, . is prolonged duration by half
+E|3---3-3-3-3|3---3-3-3-3|3---3-3-3-3|3---3-3-3-3| the actual string and fret, p for pause/rest
+E|g---g-g-g-g|g---g-g-g-g|g---g-g-g-g|g---g-g-g-g| string and notes produced
+</pre>
+<h4>Polka</h4>
+<pre>
+ |1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&| how to count
+ |  v   v   v   v|  v   v   v   v|  v   v   v   v|  v   v   v   v| _ is downstroke, v is upstroke, . is prolonged duration by half
+E|p-3-p-3-p-3-p-3|p-3-p-3-p-3-p-3|p-3-p-3-p-3-p-3|p-3-p-3-p-3-p-3| the actual string and fret, p for pause/rest
+E|p-a-p-a-p-a-p-a|p-a-p-a-p-a-p-a|p-a-p-a-p-a-p-a|p-a-p-a-p-a-p-a| string and notes produced
+</pre>
+<h4>Can-can</h4>
+<pre>
+ |1-&-2-&|1-&-2-&|1-&-2-&|1-&-2-&| how to count
+ |_ v _ v|_ v _ v|_ v _ v|_ v _ v| _ is downstroke, v is upstroke, . is prolonged duration by half
+E|x-3-x-3|-------|x-3-x-3|-------| the actual string and fret, p for pause/rest, x for left hand muting
+A|-------|x-5-x-5|-------|x-5-x-5| 
+E|x-g-x-g|-------|x-g-x-g|-------| string and notes produced
+A|-------|x-5-x-5|-------|x-5-x-5| 
+</pre>
+<h4>Reel</h4>
+<pre>
+ |1-e-&-2-e-&-3-e-&-4-e-&|1-e-&-2-e-&-3-e-&-4-e-&| how to count
+ |_     _     _     _    |_     _     _     _    | _ is downstroke, v is upstroke, . is prolonged duration by half
+ |    >     >     >     >|    >     >     >     >| accents
+E|0-p-0-0-p-0-0-p-0-0-p-0|0-p-0-0-p-0-0-p-0-0-p-0| the actual string and fret, p for pause/rest, x for left hand muting
+E|e-p-e-e-p-e-e-p-e-e-p-e|e-p-e-e-p-e-e-p-e-e-p-e| string and notes produced
+</pre>
+<h4>Sher</h4>
+<pre>
+ |1-&-2-&|1-e-&-a-2-e-&-a|1-&-2-&|1-e-&-a-2-e-&-a| how to count
+ |  v   v|    _ v _   v  |  v   v|    _ v _   v  | _ is downstroke, v is upstroke, . is prolonged duration by half
+ |  >   >|    >   >      |  >   >|    >   >      | accents
+A|p-5-p-5|p---5-5-5---5--|p-5-p-5|p---5-5-5---5--| the actual string and fret, p for pause/rest, x for left hand muting
+A|p-d-p-d|p---d-d-d---d--|p-d-p-d|p---d-d-d---d--| string and notes produced
+</pre>
+<h4>Turkish</h4>
+<pre>
+ |1-e-&-2-e-&-3-e-&-4-e-&|1-e-&-2-e-&-3-e-&-4-e-&| how to count
+ |_     _ v _ _     _ v _|_     _ v _ _     _ v _| _ is downstroke, v is upstroke, . is prolonged duration by half
+ |>                 >    |>                 >    | accents
+A|3-----3-3-3-3-----3-3-3|8-----8-8-8-8-----8-8-8| the actual string and fret, p for pause/rest, x for left hand muting
+A|c-----c-c-c-c-----c-c-c|f-----f-f-f-f-----f-f-f| string and notes produced
+</pre>
+<h4>Two step</h4>
+<pre>
+ |1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&| how to count
+ |_   _ v _   _ v|_   _ v _   _ v|_   _ v _   _ v|_   _ v _   _ v| _ is downstroke, v is upstroke, . is prolonged duration by half
+A|5---5-5-5---5-5|---------------|5---5-5-5---5-5|---------------| the actual string and fret, p for pause/rest, x for left hand muting
+D|---------------|5---5-5-5---5-5|---------------|5---5-5-5---5-5|
+A|d---d-d-d---d-d|---------------|d---d-d-d---d-d|---------------| string and notes produced
+D|---------------|g---g-g-g---g-g|---------------|g---g-g-g---g-g| 
+</pre>
+<h4>Straightwaltz</h4>
+<pre>
+ |1-&-2-&-3-&|1-&-2-&-3-&|1-&-2-&-3-&|1-&-2-&-3-&| how to count
+ |    _   _  |    _   _  |    _   _  |    _   _  | _ is downstroke, v is upstroke, . is prolonged duration by half
+A|p---3---3--|-----------|p---3---3--|-----------| the actual string and fret, p for pause/rest, x for left hand muting
+D|-----------|p---5---5--|-----------|p---5---5--|
+A|p---c---c--|-----------|p---c---c--|-----------| string and notes produced
+D|-----------|p---g---g--|-----------|p---g---g--|
+</pre>
+<h4>Viennesewaltz</h4>
+<pre>
+ |1-&-2-&-3-&|1-&-2-&-3-&|1-&-2-&-3-&|1-&-2-&-3-&| how to count
+ |_ v     _  |_ v     _  |_ v     _  |_ v     _  | _ is downstroke, v is upstroke, . is prolonged duration by half
+A|3-3.----3--|3-3.----3--|3-3.----3--|3-3.----3--| the actual string and fret, p for pause/rest, x for left hand muting
+A|c-c.----c--|c-c.----c--|c-c.----c--|c-c.----c--| string and notes produced
+</pre>
+<h4>Odd time 15/4</h4>
+<pre>
+
+</pre>
 <h3>Note names on each string and fret</h3>
 <p>Sooner or later, knowing names of the notes on each string will be to your advantage. Even if you can find given note by ear on the fretbaord, it's easier to transcribe and transpose music with this part of language of musical theory. You will find it easier to discuss music with musicians with a at least a basic knowledge of music theory.</p>
 <p>I strongly recommend playing each note on a given string, listening to it first, then play it again pronouncing its name aloud and hum or sing it, simply trying to make any sound that will match the pitch of given note the third time you play it.</p> 
