@@ -198,6 +198,27 @@ E|a---a---p-a-a-a-p-a-p-a|a---a---p-a-a-a-p-a-p-a|a---a---p-a-a-a-p-a-p-a|a---a-
 E|0---0-0-p-0-0---p-0-0-0-p-0|0---0-0-p-0-0---p-0-0-0-p-0|0---0-0-p-0-0---p-0-0-0-p-0|0---0-0-p-0-0---p-0-0-0-p-0| the actual string and fret, p for pause/rest
 E|e---e-e-p-e-e---p-e-e-e-p-e|e---e-e-p-e-e---p-e-e-e-p-e|e---e-e-p-e-e---p-e-e-e-p-e|e---e-e-p-e-e---p-e-e-e-p-e| string and notes produced
 </pre>
+<h4>Calypso - Trinidad</h4>
+<pre>
+ |1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&| how to count
+ |_     v _   _  |_ v _ v _   _  |_     v _   _  |_ v _ v _   _  | _ is downstroke, v is upstroke
+A|3---p-3-3---3--|3-3-3-3-3---3--|3---p-3-3---3--|3-3-3-3-3---3--| the actual string and fret, p for pause/rest
+A|c---p-c-c---c--|c-c-c-c-c---c--|c---p-c-c---c--|c-c-c-c-c---c--| string and notes produced
+</pre>
+<h4>Cataret - Brazil</h4>
+<pre>
+ |1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&| how to count
+ |_ v _   _   _ v|_ v _   _   _  |_ v _   _   _ v|_ v _   _   _  | _ is downstroke, v is upstroke
+E|5-5-5---5---5-5|5-5-5---5---5--|5-5-5---5---5-5|5-5-5---5---5--| the actual string and fret, p for pause/rest
+E|a-a-a---a---a-a|a-a-a---a---a--|a-a-a---a---a-a|a-a-a---a---a--| string and notes produced
+</pre>
+<h4>Cha cha - Cuba</h4>
+<pre>
+ |1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&| how to count
+ |_   _       _ v|    _ v     _ v|_   _       _ v|    _ v     _ v| _ is downstroke, v is upstroke
+A|5---5---p---5-5|p---5-5-p---5-5|5---5---p---5-5|p---5-5-p---5-5| the actual string and fret, p for pause/rest
+A|d---d---p---d-d|p---d-d-p---d-d|d---d---p---d-d|p---d-d-p---d-d| string and notes produced
+</pre>
 <h3>Note names on each string and fret</h3>
 <p>Sooner or later, knowing names of the notes on each string will be to your advantage. Even if you can find given note by ear on the fretbaord, it's easier to transcribe and transpose music with this part of language of musical theory. You will find it easier to discuss music with musicians with a at least a basic knowledge of music theory.</p>
 <p>I strongly recommend playing each note on a given string, listening to it first, then play it again pronouncing its name aloud and hum or sing it, simply trying to make any sound that will match the pitch of given note the third time you play it.</p> 
