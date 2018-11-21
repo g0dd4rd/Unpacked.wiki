@@ -524,8 +524,39 @@ A|3-3.----3--|3-3.----3--|3-3.----3--|3-3.----3--| the actual string and fret, p
 A|c-c.----c--|c-c.----c--|c-c.----c--|c-c.----c--| string and notes produced
 </pre>
 <h4>Odd time 15/4</h4>
+<p>It's best to count the example below as chunks of 4 + 4 + 4 + 3.</p>
 <pre>
-
+ |1-&-2-&-3-&-4-&-1-&-2-&-3-&-4-&-1-&-2-&-3-&-4-&-1-&-2-&-3-&| how to count
+ |_   _ v _ v _   _   _ v _ v _   _   _ v _ v _   _   _   _  | _ is downstroke, v is upstroke, . is prolonged duration by half
+E|0---0.0-0-0-0---0---0.0-0-0-0---0---0.0-0-0-0---0---0---0--| the actual string and fret, p for pause/rest, x for left hand muting
+E|e---e.e-e-e-e---e---e.e-e-e-e---e---e.e-e-e-e---e---e---e--| string and notes produced
+</pre>
+<h4>Odd time 15/8</h4>
+<p>It's best to count the example below as chunks of 3 + 3 + 4 + 3 + 2.</p>
+<pre>
+ |1-&-2-&-3-&-4-&-1-&-2-&-3-&-4| how to count
+ |_ _ _ _ _ _ _ _ _ _ _ _ _ _ _| _ is downstroke, v is upstroke, . is prolonged duration by half
+ |>     >     >       >     >  | accents
+E|5-5-5-5-5-5-5-5-5-5-5-5-5-5-5| the actual string and fret, p for pause/rest, x for left hand muting
+E|a-a-a-a-a-a-a-a-a-a-a-a-a-a-a| string and notes produced
+</pre>
+<h4>Odd time 11/4</h4>
+<p>It's best to count the example below as chunks of 4 + 4 + 3.</p>
+<pre>
+ |1-e-&-a-2-e-&-a-3-e-&-a-4-e-&-a-1-e-&-a-2-e-&-a-3-e-&-a-4-e-&-a-1-e-&-a-2-e-&-a-3-e-&-a| how to count
+ |_     v _ v   _ _ v   v _ v _ v _ v     _ v   _ _ v   v _ v _ v _       _       _      | _ is downstroke, v is upstroke, . is prolonged duration by half
+ |        >               >               >               >                              | accents
+E|0.----0-0-0---0-0-0-p-0-0-0-0-0-0.----0-0-0---0-0-0-p-0-0-0-0-0-0-------0-------0------| the actual string and fret, p for pause/rest, x for left hand muting
+E|e.----e-e-e---e-e-e-p-e-e-e-e-e-e.----e-e-e---e-e-e-p-e-e-e-e-e-e-------e-------e------| string and notes produced
+</pre>
+<h4>Odd time 11/8</h4>
+<p>It's best to count the example below as chunks 3 + 3 + 3 + 2.</p>
+<pre>
+ |1-&-2-&-3-&-4-&-1-&-2|1-&-2-&-3-&-4-&-1-&-2| how to count
+ |_ _ _ _ _ _ _ _ _ _ _|_ _ _ _ _ _ _ _ _ _ _| _ is downstroke, v is upstroke, . is prolonged duration by half
+ |>     >     >     >  |>     >     >     >  | accents
+E|3-3-3-3-3-3-3-3-3-3-3|3-3-3-3-3-3-3-3-3-3-3| the actual string and fret, p for pause/rest, x for left hand muting
+E|g-g-g-g-g-g-g-g-g-g-g|g-g-g-g-g-g-g-g-g-g-g| string and notes produced
 </pre>
 <h3>Note names on each string and fret</h3>
 <p>Sooner or later, knowing names of the notes on each string will be to your advantage. Even if you can find given note by ear on the fretbaord, it's easier to transcribe and transpose music with this part of language of musical theory. You will find it easier to discuss music with musicians with a at least a basic knowledge of music theory.</p>
