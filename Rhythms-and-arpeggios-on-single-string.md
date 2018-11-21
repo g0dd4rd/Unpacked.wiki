@@ -58,15 +58,47 @@
 E|5.5-p-5-p-5-p-5|---------------|3.3-p-3-p-3-p-3|---------------| the actual string and fret
 E|---------------|g.g-p-g-p-g-p-g|---------------|g.g-p-g-p-g-p-g| string and notes produced
 </pre>
-<h4>Blues</h4>
-<p>This is often called 'blues shuffle'.</p>
+<h4>Sikhyi - Ashanti 4/4</h4>
+<p>|&#x266A;.&#x266A;&nbsp;&#x1D13E;&nbsp;&#x266A;&nbsp;&#x1D13E;&nbsp;&#x266A;&nbsp;&#x1D13E;&nbsp;&#x266A;| sheet music notation</p>
 <pre>
- |1-e-&-2-e-&-3-e-&-4-e-&|1-e-&-2-e-&-3-e-&-4-e-&|1-e-&-2-e-&-3-e-&-4-e-&|1-e-&-2-e-&-3-e-&-4-e-&| how to count
- |_.  v _.  v _.  v _.  v|_.  v _.  v _.  v _.  v|_.  v _.  v _.  v _.  v|_.  v _.  v _.  v _.  v| _ is downstroke, v is upstroke
-E|5.--5-5.--5-5.--5-5.--5|-----------------------|5.--5-5.--5-5.--5-5.--5|-----------------------| the actual string and fret
-A|-----------------------|5.--5-5.--5-5.--5-5.--5|-----------------------|5.--5-5.--5-5.--5-5.--5| 
-E|a.--a-a.--a-a.--a-a.--a|-----------------------|a.--a-a.--a-a.--a-a.--a|-----------------------| string and notes produced
-A|-----------------------|d.--d-d.--d-d.--d-d.--d|-----------------------|d.--d-d.--d-d.--d-d.--d| 
+ |1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&| how to count
+ |_.v   v   v   v|_.v   v   v   v| _ is downstroke, v is upstroke, . prolongs note duration by half
+E|5.5-p-5-p-5-p-5|3.3-p-3-p-3-p-3| the actual string and fret, p is rest
+E|a.a-p-a-p-a-p-a|g.g-p-g-p-g-p-g| string and notes produced
+</pre>
+<h4>Adowa - Ashanti 12/8</h4>
+<p>|&#x2669;.&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x1D13E;&nbsp;&#x266A;&nbsp;&#x1D13E;&nbsp;&#x266A;&nbsp;| sheet music notation</p>
+<pre>
+ |1-e-&-2-e-&-3-e-&-4-e-&|1-e-&-2-e-&-3-e-&-4-e-&| how to count
+ |_.    _ _ _ _ _   _   _|_.    _ _ _ _ _   _   _| _ is downstroke, v is upstroke, . prolongs note duration by half
+E|5.----x-x-5-5-x-p-x-p-5|3.----x-x-3-3-x-p-x-p-3| the actual string and fret, p is rest, x is left-hand muting while strumming
+E|a.----x-x-a-a-x-p-x-p-a|a.----x-x-a-a-x-p-x-p-a| string and notes produced
+</pre>
+<h4>Akom - Ashanti 3/4</h4>
+<p>|&#x266A;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x2669;&nbsp;| sheet music notation</p>
+<pre>
+ |1-&-2-&-3-&|1-&-2-&-3-&| how to count
+ |_ v _ v _  |_ v _ v _  | _ is downstroke, v is upstroke, . prolongs note duration by half
+E|5-5-x-5-5--|3-3-x-3-3--| the actual string and fret, p is rest, x is left-hand muting while strumming
+E|a-a-x-a-a--|g-g-x-g-g--| string and notes produced
+</pre>
+<h4>Gahu - Ewe 4/4</h4>
+<p>|&#x266A;&nbsp;.&#x1D161;&nbsp;&#x1D13E;&nbsp;&#x266A;&nbsp;&#x1D13E;&nbsp;&#x1D161;&nbsp;&#x1D161;&nbsp;&#x1D13E;&nbsp;&#x266A;&nbsp;| sheet music notation</p>
+<pre>
+ |1-e-&-a-2-e-&-a-3-e-&-a-4-e-&-a|1-e-&-a-2-e-&-a-3-e-&-a-4-e-&-a| how to count
+ |_.    v     v       _ v     v  |_.    v     v       _ v     v  | _ is downstroke, v is upstroke, . prolongs note duration by half
+E|5.----5-p---5---p---5-5-p---5--|3.----3-p---3---p---3-3-p---3--| the actual string and fret, p is rest, x is left-hand muting while strumming
+E|a.----a-p---a---p---a-a-p---a--|g.----a-p---g---p---g-g-p---g--| string and notes produced
+</pre>
+<h4>Blues 4/4</h4>
+<p>This is often called 'blues shuffle'.</p>
+<p>|&#x266A;&nbsp;.&#x1D161;&nbsp;&#x266A;&nbsp;.&#x1D161;&nbsp;&#x266A;&nbsp;.&#x1D161;&nbsp;&#x266A;&nbsp;.&#x1D161;&nbsp;| sheet music notation</p>
+<pre>
+ |1-e-&-a-2-e-&-a-3-e-&-a-4-e-&-a|1-e-&-a-2-e-&-a-3-e-&-a-4-e-&-a|  how to count
+ |_.    v _.    v _.    v _.    v|_.    v _.    v _.    v _.    v| _ is downstroke, v is upstroke, . is prolonged duration by half
+ |>       >       >       >      |>       >       >       >      | accents
+E|5.----5-5.----5-5.----5-5.----5|10.--10-10.--10-10.--10-10.--10| the actual string and fret
+E|a.----a-a.----a-a.----a-a.----a|d.----d-d.----d-d.----d-d.----d| string and notes produced
 </pre>
 <h4>Country</h4>
 <p>Rhythmic patterns in country are often song-specific.</p>
