@@ -50,14 +50,6 @@
 </ul>
 <h3>Most common rhythms</h3>
 <p>There are many genres of music, mostly identified by the rhythms they use. Rhythms and tempos often reflect the pace of life in a given culture. Following is a list of the most common and recognizable rhythms per country, or rather to say, a culture. This list is far from exhaustive, rather it is just illustrative.</p>
-<h4>Sikhyi - Ashanti</h4>
-<pre>
- |&#x266A;.&#x266A;-&#x1D13E;-&#x266A;-&#x1D13E;-&#x266A;-&#x1D13E;-&#x266A;| sheet music notation
- |1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&| how to count
- |_.v   v   v   v|_.v   v   v   v|_.v   v   v   v|_.v   v   v   v| _ is downstroke, v is upstroke
-E|5.5-p-5-p-5-p-5|---------------|3.3-p-3-p-3-p-3|---------------| the actual string and fret
-E|---------------|g.g-p-g-p-g-p-g|---------------|g.g-p-g-p-g-p-g| string and notes produced
-</pre>
 <h4>Sikhyi - Ashanti 4/4</h4>
 <p>|&#x266A;.&#x266A;&nbsp;&#x1D13E;&nbsp;&#x266A;&nbsp;&#x1D13E;&nbsp;&#x266A;&nbsp;&#x1D13E;&nbsp;&#x266A;| sheet music notation</p>
 <pre>
