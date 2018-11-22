@@ -82,8 +82,7 @@ E|a-a-x-a-a--|g-g-x-g-g--| string and notes produced
 E|5.----5-p---5---p---5-5-p---5--|3.----3-p---3---p---3-3-p---3--| the actual string and fret, p is rest, x is left-hand muting while strumming
 E|a.----a-p---a---p---a-a-p---a--|g.----a-p---g---p---g-g-p---g--| string and notes produced
 </pre>
-<h4>Blues 4/4</h4>
-<p>This is often called 'blues shuffle'.</p>
+<h4>Blues shuffle 4/4</h4>
 <p>|&#x266A;&nbsp;.&#x1D161;&nbsp;&#x266A;&nbsp;.&#x1D161;&nbsp;&#x266A;&nbsp;.&#x1D161;&nbsp;&#x266A;&nbsp;.&#x1D161;&nbsp;| sheet music notation</p>
 <pre>
  |1-e-&-a-2-e-&-a-3-e-&-a-4-e-&-a|1-e-&-a-2-e-&-a-3-e-&-a-4-e-&-a|  how to count
@@ -92,54 +91,92 @@ E|a.----a-p---a---p---a-a-p---a--|g.----a-p---g---p---g-g-p---g--| string and no
 E|5.----5-5.----5-5.----5-5.----5|10.--10-10.--10-10.--10-10.--10| the actual string and fret
 E|a.----a-a.----a-a.----a-a.----a|d.----d-d.----d-d.----d-d.----d| string and notes produced
 </pre>
-<h4>Country</h4>
+<h4>Blues pinky patterns 4/4</h4>
+<p>|&#x266A;.&#x1D161;&nbsp;&#x266A;.&#x1D161;&nbsp;&#x266A;.&#x1D161;&nbsp;&#x266A;.&#x1D161;&nbsp;| sheet music notation</p>
+<pre>
+ |1-e-&-a-2-e-&-a-3-e-&-a-4-e-&-a|1-e-&-a-2-e-&-a-3-e-&-a-4-e-&-a| how to count
+ |_.    v _.    v _.    v _.    v|_.    v _.    v _.    v _.    v| _ is downstroke, v is upstroke, . is prolonged duration by half
+A|5.----5-7.----7-5.----5-7.----7|5.----5-7.----7-5.----5-7.----7| 
+E|3.----3-3.----3-3.----3-3.----3|3.----3-3.----3-3.----3-3.----3| the actual string and fret 
+A|d.----d-e.----e-d.----d-e.----e|d.----d-e.----e-d.----d-e.----e|
+E|g.----g-g.----g-g.----g-g.----g|g.----g-g.----g-g.----g-g.----g| string and notes produced
+</pre>
+<h4>Blues slow (down home) 4/4</h4>
+<p>|&#x2669;&nbsp;&#x2669;&nbsp;&#x2669;&nbsp;&#x2669;&nbsp;| sheet music notation</p>
+<pre>
+ |1-2-3-4|1-2-3-4| how to count
+ |_ _ _ _|_ _ _ _| _ is downstroke, v is upstroke, . is prolonged duration by half
+ |>      |>      | accents
+E|3-3-3-3|8-8-8-8| the actual string and fret
+E|g-g-g-g|c-c-c-c| string and notes produced
+</pre>
+<h4>Blues feels 12/8</h4>
+<p>|&#x1D161;&nbsp;&#x1D161;&nbsp;&#x1D161;&nbsp;&#x1D161;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x1D161;&nbsp;&#x1D161;&nbsp;&#x1D161;&nbsp;&#x1D161;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x266A;| sheet music notation</p>
+<pre>
+ |1-e-&-a-2-e-&-a-3-e-&-a-4-e-&-a|1-e-&-a-2-e-&-a-3-e-&-a-4-e-&-a| how to count
+ |_ _ v _ _  _  _ _ _ v _ _  _  _|_ _ v _ _  _  _ _ _ v _ _  _  _| _ is downstroke, v is upstroke, . is prolonged duration by half
+ |>       >       >       >      |>       >       >       >      | accents
+A|0-0-0-0-0--0--0-0-0-0-0-0--0--0|5-5-5-5-5--5--5-5-5-5-5-5--5--5| the actual string and fret
+A|a-a-a-a-a--a--a-a-a-a-a-a--a--a|d-d-d-d-d--d--d-d-d-d-d-d--d--d| string and notes produced
+</pre>
+<h4>Country 4/4</h4>
 <p>Rhythmic patterns in country are often song-specific.</p>
+<p>|&#x2669;&nbsp;&#x2669;&nbsp;&#x2669;&nbsp;&#x2669;&nbsp;| sheet music notation</p>
 <pre>
- |1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&| how to count
- |>   >          |>   >          |>   >          |>   >          | > is accent - the note is played stronger
- |_   _ v _   _ v|_   _ v _   _ v|_   _ v _   _ v|_   _ v _   _ v| _ is downstroke, v is upstroke
-A|3---3-3-3---3-3|3---3-3-3---3-3|---------------|---------------| the actual string and fret
-D|---------------|---------------|5---5-5-5---5-5|5---5-5-5---5-5| 
-A|c---c-c-c---c-c|c---c-c-c---c-c|---------------|---------------| string and notes produced
-D|---------------|---------------|g---g-g-g---g-g|g---g-g-g---g-g|
+ |1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&| how to count
+ |>   >          |>   >          | is accent - the note is played stronger
+ |_   _ v _   _ v|_   _ v _   _ v| _ is downstroke, v is upstroke
+E|8---8-8-8---8-8|3---3-3-3---3-3| the actual string and fret
+E|c---c-c-c---c-c|g---g-g-g---g-g| string and notes produced
 </pre>
-<h4>Disco</h4>
+<h4>Disco 4/4</h4>
 <p>Yes, you read it right - disco.</p>
+<p>|&#x1D161;&nbsp;&#x1D161;&nbsp;&#x1D161;&nbsp;&#x1D161;&nbsp;&#x1D161;&nbsp;&#x1D161;&nbsp;&#x1D161;&nbsp;&#x1D161;&nbsp;&#x1D161;&nbsp;&#x1D161;&nbsp;&#x1D161;&nbsp;&#x1D161;&nbsp;&#x1D161;&nbsp;&#x1D161;&nbsp;&#x1D161;&nbsp;&#x1D161;&nbsp;| sheet music notation</p>
 <pre>
- |1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&| how to count
- |_   _   _   _ v|_   _   _   _ v|_   _   _   _ v|_   _   _   _ v| _ is downstroke, v is upstroke
-A|5---5---5---5-5|5---5---5---5-5|---------------|---------------| the actual string and fret
-D|---------------|---------------|5---5---5---5-5|5---5---5---5-5|
-A|d---d---d---d-d|d---d---d---d-d|---------------|---------------| string and notes produced
-D|---------------|---------------|g---g---g---g-g|g---g---g---g-g| 
+ |1-e-&-a-2-e-&-a-3-e-&-a-4-e-&-a|1-e-&-a-2-e-&-a-3-e-&-a-4-e-&-a| how to count
+ |_ v _ v _ v _ v _ v _ v _ v _ v| _ is downstroke, v is upstroke
+D|0-0-0-0-0-0-0-0|5-5-5-5-5-5-5-5| the actual string and fret
+A|d-d-d-d-d-d-d-d|g-g-g-g-g-g-g-g| string and notes produced
 </pre>
-<h4>Folk</h4>
+<h4>Folk 4/4</h4>
 <p>Folk rhythm is often accustomed to the way lyrics are phrased.</p>
+<p>|&#x2669;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;| sheet music notation</p>
 <pre>
- |1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&| how to count
- |_   _ v _ v _ v|_   _ v _ v _ v|_   _ v _ v _ v|_   _ v _ v _ v| _ is downstroke, v is upstroke
-A|5---5-5-5-5-5-5|---------------|5---5-5-5-5-5-5|---------------| the actual string and fret
-A|---------------|3---3-3-3-3-3-3|---------------|3---3-3-3-3-3-3|
-A|d---d-d-d-d-d-d|---------------|d---d-d-d-d-d-d|---------------| string and notes produced
-A|---------------|c---c-c-c-c-c-c|---------------|c---c-c-c-c-c-c|
+ |1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&| how to count
+ |_   _ v _ v _ v|_   _ v _ v _ v| _ is downstroke, v is upstroke
+A|5---5-5-5-5-5-5|3---3-3-3-3-3-3| the actual string and fret
+A|d---d-d-d-d-d-d|c---c-c-c-c-c-c| string and notes produced
 </pre>
-<h4>Funk</h4>
+<h4>Funk 4/4</h4>
 <p>Funk rhythms are usually laid out in sixteenths notes</p>
+<p>|&#x2669;&nbsp;&#x2669;&nbsp;&#x1D13D;&nbsp;&#x1D161;&nbsp;&#x1D161;&nbsp;&#x1D161;&nbsp;&#x1D161;&nbsp;| sheet music notation</p>
 <pre>
- |1-e-&-a-2-e-&-a-3-e-&-a-4-e-&-a| how to count
- |_       _               _ v _ v| _ is downstroke, v is upstroke
- |                        >      | accents
-A|7-------7---------------7-7-7-7| the actual string and fret
-A|e-------e---------------e-e-e-e| string and notes produced
+ |1-e-&-a-2-e-&-a-3-e-&-a-4-e-&-a|1-e-&-a-2-e-&-a-3-e-&-a-4-e-&-a| how to count
+ |_       _               _ v _ v|_       _               _ v _ v| _ is downstroke, v is upstroke
+ |                        >      |                        >      | accents
+A|7-------7-------p-------7-7-7-7|7-------7-------p-------7-7-7-7| the actual string and fret
+A|e-------e-------p-------e-e-e-e|e-------e-------p-------e-e-e-e| string and notes produced
 </pre>
-<h4>Jazz</h4>
+<h4>Jazz swing 4/4</h4>
 <p>The signature feature of jazz rhythm is often the use of eighth note triplets.</p>
+<p>|&#x2669;&nbsp;&#x1D13E;&nbsp;&#x266A;&nbsp;&#x1D13C;&nbsp;| sheet music notation</p>
 <pre>
- |1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&| how to count
- |_     v        |_     v   v    |_     v        |_     v   v    | _ is downstroke, v is upstroke
-E|3---p-3-p---p--|3---p-3-p-3-p--|3---p-3-p---p--|3---p-3-p-3-p--| the actual string and fret, p for pause/rest
-E|g---p-g-p---p--|g---p-g-p-g-p--|g---p-g-p---p--|g---p-g-p-g-p--| string and notes produced
+ |1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&| how to count
+ |_     v        |_     v   v    | _ is downstroke, v is upstroke
+E|3---p-3-p---p--|3---p-3-p-3-p--| the actual string and fret, p for pause/rest
+E|g---p-g-p---p--|g---p-g-p-g-p--| string and notes produced
 </pre>
+<h4>Jazz four-bar phrases 4/4</h4>
+<p>With longer phrases like this one, learn the longest possible chunk you can remember, then learn another and connect them. Continue in this fashion until you are able to play the whole phrase.</p>
+<p>|&#x1D13E;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x1D13E;&nbsp;|&#x266A;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;|&#x266A;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;|&#x1D13E;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x1D13E;&nbsp;| sheet music notation</p>
+<pre>
+ |1-e-&-a-2-e-&-a-3-e-&-a-4-e-&-a|1-e-&-a-2-e-&-a-3-e-&-a-4-e-&-a|1-e-&-a-2-e-&-a-3-e-&-a-4-e-&-a|1-e-&-a-2-e-&-a-3-e-&-a-4-e-&-a| how to count
+ |    v   _   v   _   v       v  |_   v   _   v   _   v   _   v  |_  v  _ _  v  _ _   v   _   v  |    v   _  v  _ _   v       v  | _ is downstroke, v is upstroke
+A|p---0---0---0---0---0---p---0--|0---0---0---0---0---0---0---0--|5--5--5-5--5--5-5---5---5---5--|p---5---5--5--5-5---5---p---5--| the actual string and fret, p for pause/rest
+A|p---a---a---a---a---a---p---a--|a---a---a---a---a---a---a---a--|d--d--d-d--d--d-d---d---d---d--|p---d---d--d--d-d---d---p---d--| string and notes produced
+</pre>
+<h4>Jazz waltz 3/4</h4>
+<p>Please avoid that oomp-pa-pa feel.</p>
 <h4>Ballads</h4>
 <p>Ballad requires you to listen what is going on around you to create appropriate atmosphere.</p>
 <pre>
