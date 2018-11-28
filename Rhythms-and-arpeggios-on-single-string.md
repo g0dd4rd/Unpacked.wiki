@@ -57,6 +57,8 @@
  |_.v   v   v   v|_.v   v   v   v| _ is downstroke, v is upstroke, . prolongs note duration by half
 E|5.5-p-5-p-5-p-5|3.3-p-3-p-3-p-3| the actual string and fret, p is rest
 E|a.a-p-a-p-a-p-a|g.g-p-g-p-g-p-g| string and notes produced
+E|5.8-p-0-p-5-p-8|3.7-p-10-p-3-p-7| A and G major arpeggios
+E|a.c-p-e-p-a-p-c|g.b-p-d--p-g-p-b| A and G major arpeggios' notes
 </pre>
 <h4>Adowa - Ashanti 12/8</h4>
 <p>|&#x2669;.&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x1D13E;&nbsp;&#x266A;&nbsp;&#x1D13E;&nbsp;&#x266A;&nbsp;| sheet music notation</p>
@@ -177,189 +179,232 @@ A|p---a---a---a---a---a---p---a--|a---a---a---a---a---a---a---a--|d--d--d-d--d--
 </pre>
 <h4>Jazz waltz 3/4</h4>
 <p>Please avoid that oomp-pa-pa feel.</p>
-<h4>Ballads</h4>
+<p>|&#x266A;&nbsp;&#x266A;&nbsp;&#x1D13E;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;|&#x266A;&nbsp;&#x266A;&nbsp;&#x1D13E;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;|&#x266A;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;| sheet music notation</p>
+<pre>
+ |1-e-&-a-2-e-&-a-3-e-&-a|1-e-&-a-2-e-&-a-3-e-&-a|1-e-&-a-2-e-&-a-3-e-&-a|1-e-&-a-2-e-&-a-3-e-&-a| how to count
+ |_   v       v   _   v  |_   v       v   _   v  |_  v  _ _  v  _ _  v  _|_                      | _ is downstroke, v is upstroke
+E|8---8---p---8---8---8--|8---8---p---8---8---8--|8--8--8-8--8--8-8--8--8|8~~~~~~~~~~~~~~~~~~~~~~| the actual string and fret, p for pause/rest, ~ for sustaining the note
+E|c---c---p---c---c---c--|c---c---p---c---c---c--|c--c--c-c--c--c-c--c--c|c~~~~~~~~~~~~~~~~~~~~~~| string and notes produced
+</pre>
+<h4>Ballads 4/4</h4>
 <p>Ballad requires you to listen what is going on around you to create appropriate atmosphere.</p>
+<p>|&#x2669;&nbsp;&#x2669;&nbsp;&#x2669;&nbsp;&#x2669;&nbsp;| sheet music notation</p>
 <pre>
- |1-2-3-4-|1-2-3-4-|1-2-3-4-|1-2-3-4-| how to count
- |_ _ _ _ |_ _ _ _ |_ _ _ _ |_ _ _ _ | _ is downstroke, v is upstroke
-A|5-5-5-5-|5-5-5-5-|5-5-5-5-|5-5-5-5-| the actual string and fret, p for pause/rest
-A|d-d-d-d-|d-d-d-d-|d-d-d-d-|d-d-d-d-| string and notes produced
+ |1-2-3-4|1-2-3-4|1-2-3-4|1-2-3-4| how to count
+ |_ _ _ _|_ _ _ _|_ _ _ _|_ _ _ _| _ is downstroke, v is upstroke
+A|5-5-5-5|5-5-5-5|5-5-5-5|5-5-5-5| the actual string and fret, p for pause/rest
+A|d-d-d-d|d-d-d-d|d-d-d-d|d-d-d-d| string and notes produced
 </pre>
-<h4>Dixie</h4>
+<h4>Dixie 2/4</h4>
 <p>Try to create that banjo vibe typical for dixieland.</p>
+<p>|&#x1D13D;&nbsp;&#x2669;&nbsp;&#x1D13D;&nbsp;&#x2669;&nbsp;|&#x1D13D;&nbsp;&#x2669;&nbsp;&#x1D13D;&nbsp;&#x2669;&nbsp;| sheet music notation</p>
 <pre>
- |1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&| how to count
- |_   _ v   v _  |_   _ v   v _  |_   _ v   v _  |_   _ v   v _  | _ is downstroke, v is upstroke
-E|3---3.3-p-3-3--|3---3.3-p-3-3--|3---3.3-p-3-3--|3---3.3-p-3-3--| the actual string and fret, p for pause/rest
-E|g---g.g-p-g-g--|g---g.g-p-g-g--|g---g.g-p-g-g--|g---g.g-p-g-g--| string and notes produced
+ |1-&-2-&|1-&-2-&| how to count
+ |  v   v|  v   v| _ is downstroke, v is upstroke
+E|p-3-p-3|p-3-p-3| the actual string and fret, p for pause/rest
+E|p-g-p-g|p-g-p-g| string and notes produced
 </pre>
-<h4>Afoxe - Latin</h4>
+<h4>Afoxe - Brazil 4/4</h4>
+<p>|&#x2669;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x2669;&nbsp;&#x2669;&nbsp;|&#x2669;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x2669;&nbsp;| sheet music notation</p>
 <pre>
- |1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&| how to count
- |_   _ v _   _  |_   _ v _ v _  |_   _ v _   _  |_   _ v _ v _  | _ is downstroke, v is upstroke
-A|5---5-5-5---5--|5---5-5-5-5-5--|5---5-5-5---5--|5---5-5-5-5-5--| the actual string and fret, p for pause/rest
-A|d---d-d-d---d--|d---d-d-d-d-d--|d---d-d-d---d--|d---d-d-d-d-d--| string and notes produced
+ |1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&| how to count
+ |_   _ v _   _  |_   _ v _ v _  | _ is downstroke, v is upstroke
+A|5---x-5-x---x--|5---x-5-x-x-5--| the actual string and fret, p for pause/rest, x left-hand muting while strumming
+A|d---x-d-x---x--|d---x-d-x-x-d--| string and notes produced
 </pre>
-<h4>Afro-cuban</h4>
+<h4>Afro - Cuban 4/4</h4>
+<p>|&#x266A;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;| sheet music notation</p>
 <pre>
- |1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&| how to count
- |_ v _ v _ v _ v|_ v _ v _ v _ v|_ v _ v _ v _ v|_ v _ v _ v _ v| _ is downstroke, v is upstroke
- |  >     > > >  |  >     > > >  |  >     > > >  |  >     > > >  | accents
-A|5-5-5-5-5-5-5-5|5-5-5-5-5-5-5-5|5-5-5-5-5-5-5-5|5-5-5-5-5-5-5-5| the actual string and fret, p for pause/rest
-A|d-d-d-d-d-d-d-d|d-d-d-d-d-d-d-d|d-d-d-d-d-d-d-d|d-d-d-d-d-d-d-d| string and notes produced
+ |1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&| how to count
+ |_ v _ v _ v _ v|_ v _ v _ v _ v| _ is downstroke, v is upstroke
+ |  >     > > >  |  >     > > >  | accents
+A|5-5-5-5-5-5-5-5|5-5-5-5-5-5-5-5| the actual string and fret, p for pause/rest
+A|d-d-d-d-d-d-d-d|d-d-d-d-d-d-d-d| string and notes produced
 </pre>
-<h4>Baion - Brazil</h4>
+<h4>Afro - Cuban 6/8</h4>
+<p>Afro - Cuban 6/8 feels are often written in 4/4, which produces 6 against 4 feel which is common in this style.</p>
+<p>|&#x266A;&nbsp;&#x1D13E;&nbsp;&#x266A;&nbsp;&#x1D13E;&nbsp;&#x1D13E;&nbsp;&#x266A;&nbsp;&#x1D13E;&nbsp;&#x266A;&nbsp;&#x1D13E;&nbsp;&#x266A;&nbsp;&#x1D13E;&nbsp;&#x1D13E;&nbsp;| sheet music notation</p>
 <pre>
- |1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&| how to count
- |_   _ v _   _ v|_   _ v _   _ v|_   _ v _   _ v|_   _ v _   _ v| _ is downstroke, v is upstroke
-E|3---3-3-3---3-3|3---3-3-3---3-3|3---3-3-3---3-3|3---3-3-3---3-3| the actual string and fret, p for pause/rest
-E|g---g-g-g---g-g|g---g-g-g---g-g|g---g-g-g---g-g|g---g-g-g---g-g| string and notes produced
+ |1-e-&-a-2-e-&-a-3-e-&-a-4-e-&-a|1-e-&-a-2-e-&-a-3-e-&-a-4-e-&-a| how to count
+ |_     v       _    v    _      |_     v       _    v    _      | _ is downstroke, v is upstroke
+E|5--p--5-p--p--5-p--5--p-5--p--p|5--p--5-p--p--5-p--5--p-5--p--p| the actual string and fret, p for pause/rest
+E|a--p--a-p--p--a-p--a--p-a--p--p|a--p--a-p--p--a-p--a--p-a--p--p| string and notes produced
 </pre>
-<h4>Beguine</h4>
+<h4>Baion - Brazil 4/4</h4>
+<p>|&#x2669;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x2669;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;| sheet music notation</p>
 <pre>
- |1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&| how to count
- |_ v   v _ v _ v|_ v   v _ v _ v|_ v   v _ v _ v|_ v   v _ v _ v| _ is downstroke, v is upstroke
-A|3-3---3-3-3-3-3|3-3---3-3-3-3-3|3-3---3-3-3-3-3|3-3---3-3-3-3-3| the actual string and fret, p for pause/rest
-A|c-c---c-c-c-c-c|c-c---c-c-c-c-c|c-c---c-c-c-c-c|c-c---c-c-c-c-c| string and notes produced
+ |1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&| how to count
+ |_   _ v _   _ v|_   _ v _   _ v| _ is downstroke, v is upstroke
+E|3---3-3-3---3-3|3---3-3-3---3-3| the actual string and fret, p for pause/rest
+E|g---g-g-g---g-g|g---g-g-g---g-g| string and notes produced
 </pre>
-<h4>Bolero</h4>
+<h4>Beguine 4/4</h4>
+<p>|&#x266A;&nbsp;&#x2669;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;| sheet music notation</p>
+<pre>
+ |1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&| how to count
+ |_ v   v _ v _ v|_ v   v _ v _ v| _ is downstroke, v is upstroke
+A|3-3---3-3-3-3-3|3-3---3-3-3-3-3| the actual string and fret, p for pause/rest
+A|c-c---c-c-c-c-c|c-c---c-c-c-c-c| string and notes produced
+</pre>
+<h4>Bolero 4/4</h4>
+<p>|&#x266A;&nbsp;&#x1D161;&nbsp;&#x1D161;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;| sheet music notation</p>
 <pre>
  |1-e-&-a-2-e-&-a-3-e-&-a-4-e&-a|1-e-&-a-2-e-&-a-3-e-&-a-4-e&-a| how to count
  |_   _ v _   v   _   v   _  v  |_   _ v _   v   _   v   _  v  | _ is downstroke, v is upstroke
 A|3---3-3-3---3---3---3---3--3--|3---3-3-3---3---3---3---3--3--| the actual string and fret, p for pause/rest
 A|c---c-c-c---c---c---c---c--c--|c---c-c-c---c---c---c---c--c--| string and notes produced
 </pre>
-<h4>Bossa nova - Brazil</h4>
+<h4>Bossa nova - Brazil 4/4</h4>
+<p>|&#x266A;&nbsp;&#x1D13E;&nbsp;&#x1D13E;&nbsp;&#x266A;&nbsp;&#x1D13D;&nbsp;&#x266A;&nbsp;&#x1D13E;&nbsp;| sheet music notation</p>
 <pre>
- |1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&| how to count
- |_     v     _  |    _     v    |_     v     _  |    _     v    | _ is downstroke, v is upstroke
-E|1-p-p-1-p---1-p|p---1-p-p-1-p--|1-p-p-1-p---1-p|p---1-p-p-1-p--| the actual string and fret, p for pause/rest
-E|f-p-p-f-p---f-p|p---f-p-p-f-p--|f-p-p-f-p---f-p|p---f-p-p-f-p--| string and notes produced
+ |1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&| how to count
+ |_     v     _  |    _     v    | _ is downstroke, v is upstroke
+E|1-p-p-1-p---1-p|p---1-p-p-1-p--| the actual string and fret, p for pause/rest
+E|f-p-p-f-p---f-p|p---f-p-p-f-p--| string and notes produced
 </pre>
 <h4>Bossa nova 5/4</h4>
+<p>|&#x2669;&nbsp;&#x2669;&nbsp;&#x1D13E;&nbsp;&#x266A;&nbsp;&#x1D13D;&nbsp;&#x2669;&nbsp;| sheet music notation</p>
 <p>This is first odd-time signature rhythm, where we count to five instead of four.</p>
 <pre>
- |1-&-2-&-3-&-4-&-5-&|1-&-2-&-3-&-4-&-5-&|1-&-2-&-3-&-4-&-5-&|1-&-2-&-3-&-4-&-5-&| how to count
- |_   _     v     _  |_   _     v     _  |_   _     v     _  |_   _     v     _  | _ is downstroke, v is upstroke
-A|5---5---p-5-p---5--|5---5---p-5-p---5--|5---5---p-5-p---5--|5---5---p-5-p---5--| the actual string and fret, p for pause/rest
-A|d---d---p-d-p---d--|d---d---p-d-p---d--|d---d---p-d-p---d--|d---d---p-d-p---d--| string and notes produced
+ |1-&-2-&-3-&-4-&-5-&|1-&-2-&-3-&-4-&-5-&| how to count
+ |_   _     v     _  |_   _     v     _  | _ is downstroke, v is upstroke
+A|5---5---p-5-p---5--|5---5---p-5-p---5--| the actual string and fret, p for pause/rest
+A|d---d---p-d-p---d--|d---d---p-d-p---d--| string and notes produced
 </pre>
 <h4>Bossa nova 6/4</h4>
 <p>Make sure you count to six, or count to three twice if you want to break down the rhythm.</p>
+<p>|&#x2669;&nbsp;&#x2669;&nbsp;&#x1D13E;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x1D13E;&nbsp;&#x266A;&nbsp;&#x1D13E;&nbsp;&#x266A;&nbsp;| sheet music notation</p>
 <pre>
- |1-&-2-&-3-&-4-&-5-&-6-&|1-&-2-&-3-&-4-&-5-&-6-&|1-&-2-&-3-&-4-&-5-&-6-&|1-&-2-&-3-&-4-&-5-&-6-&| how to count
- |_   _     v _ v   v   v|_   _     v _ v   v   v|_   _     v _ v   v   v|_   _     v _ v   v   v| _ is downstroke, v is upstroke
-E|5---5---p-5-5-5-p-5-p-5|5---5---p-5-5-5-p-5-p-5|5---5---p-5-5-5-p-5-p-5|5---5---p-5-5-5-p-5-p-5| the actual string and fret, p for pause/rest
-E|a---a---p-a-a-a-p-a-p-a|a---a---p-a-a-a-p-a-p-a|a---a---p-a-a-a-p-a-p-a|a---a---p-a-a-a-p-a-p-a| string and notes produced
+ |1-&-2-&-3-&-4-&-5-&-6-&|1-&-2-&-3-&-4-&-5-&-6-&| how to count
+ |_   _     v _ v   v   v|_   _     v _ v   v   v| _ is downstroke, v is upstroke
+E|5---5---p-5-5-5-p-5-p-5|5---5---p-5-5-5-p-5-p-5| the actual string and fret, p for pause/rest
+E|a---a---p-a-a-a-p-a-p-a|a---a---p-a-a-a-p-a-p-a| string and notes produced
 </pre>
 <h4>Bossa nova 7/4</h4>
 <p>Make sure you count to seven. This kind of time signature is often broken down to 3 + 4, or 4 + 3.</p>
+<p>|&#x2669;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x1D13E;&nbsp;&#x266A;&nbsp;&#x2669;&nbsp;&#x1D13E;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x1D13E;&nbsp;&#x266A;&nbsp;| sheet music notation</p>
 <pre>
- |1-&-2-&-3-&-4-&-5-&-6-&-7-&|1-&-2-&-3-&-4-&-5-&-6-&-7-&|1-&-2-&-3-&-4-&-5-&-6-&-7-&|1-&-2-&-3-&-4-&-5-&-6-&-7-&| how to count
- |_   _ v   v _     v _ v   v|_   _ v   v _     v _ v   v|_   _ v   v _     v _ v   v|_   _ v   v _     v _ v   v| _ is downstroke, v is upstroke
-E|0---0-0-p-0-0---p-0-0-0-p-0|0---0-0-p-0-0---p-0-0-0-p-0|0---0-0-p-0-0---p-0-0-0-p-0|0---0-0-p-0-0---p-0-0-0-p-0| the actual string and fret, p for pause/rest
-E|e---e-e-p-e-e---p-e-e-e-p-e|e---e-e-p-e-e---p-e-e-e-p-e|e---e-e-p-e-e---p-e-e-e-p-e|e---e-e-p-e-e---p-e-e-e-p-e| string and notes produced
+ |1-&-2-&-3-&-4-&-5-&-6-&-7-&|1-&-2-&-3-&-4-&-5-&-6-&-7-&| how to count
+ |_   _ v   v _     v _ v   v|_   _ v   v _     v _ v   v| _ is downstroke, v is upstroke
+E|0---0-0-p-0-0---p-0-0-0-p-0|0---0-0-p-0-0---p-0-0-0-p-0| the actual string and fret, p for pause/rest
+E|e---e-e-p-e-e---p-e-e-e-p-e|e---e-e-p-e-e---p-e-e-e-p-e| string and notes produced
 </pre>
-<h4>Calypso - Trinidad</h4>
+<h4>Calypso - Trinidad 4/4</h4>
+<p>|&#x2669;&nbsp;&#x1D13E;&nbsp;&#x266A;&nbsp;&#x2669;&nbsp;&#x2669;&nbsp;| sheet music notation</p>
 <pre>
- |1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&| how to count
- |_     v _   _  |_ v _ v _   _  |_     v _   _  |_ v _ v _   _  | _ is downstroke, v is upstroke
-A|3---p-3-3---3--|3-3-3-3-3---3--|3---p-3-3---3--|3-3-3-3-3---3--| the actual string and fret, p for pause/rest
-A|c---p-c-c---c--|c-c-c-c-c---c--|c---p-c-c---c--|c-c-c-c-c---c--| string and notes produced
+ |1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&| how to count
+ |_     v _   _  |_ v _ v _   _  | _ is downstroke, v is upstroke
+A|3---p-3-3---3--|3-3-3-3-3---3--| the actual string and fret, p for pause/rest
+A|c---p-c-c---c--|c-c-c-c-c---c--| string and notes produced
 </pre>
-<h4>Cataret - Brazil</h4>
+<h4>Cataret - Brazil 4/4</h4>
+<p>|&#x266A;&nbsp;&#x266A;&nbsp;&#x2669;&nbsp;&#x2669;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;|&#x266A;&nbsp;&#x266A;&nbsp;&#x2669;&nbsp;&#x2669;&nbsp;&#x2669;&nbsp;| sheet music notation</p>
 <pre>
- |1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&| how to count
- |_ v _   _   _ v|_ v _   _   _  |_ v _   _   _ v|_ v _   _   _  | _ is downstroke, v is upstroke
-E|5-5-5---5---5-5|5-5-5---5---5--|5-5-5---5---5-5|5-5-5---5---5--| the actual string and fret, p for pause/rest
-E|a-a-a---a---a-a|a-a-a---a---a--|a-a-a---a---a-a|a-a-a---a---a--| string and notes produced
+ |1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&| how to count
+ |_ v _   _   _ v|_ v _   _   _  | _ is downstroke, v is upstroke
+E|5-5-5---5---5-5|5-5-5---5---5--| the actual string and fret, p for pause/rest
+E|a-a-a---a---a-a|a-a-a---a---a--| string and notes produced
 </pre>
-<h4>Cha cha - Cuba</h4>
+<h4>Cha cha - Cuba 4/4</h4>
+<p>|&#x2669;&nbsp;&#x2669;&nbsp;&#x1D13D;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;|&#x1D13D;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x1D13D;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;| sheet music notation</p>
 <pre>
- |1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&| how to count
- |_   _       _ v|    _ v     _ v|_   _       _ v|    _ v     _ v| _ is downstroke, v is upstroke
-A|5---5---p---5-5|p---5-5-p---5-5|5---5---p---5-5|p---5-5-p---5-5| the actual string and fret, p for pause/rest
-A|d---d---p---d-d|p---d-d-p---d-d|d---d---p---d-d|p---d-d-p---d-d| string and notes produced
+ |1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&| how to count
+ |_   _       _ v|    _ v     _ v| _ is downstroke, v is upstroke
+A|5---5---p---5-5|p---5-5-p---5-5| the actual string and fret, p for pause/rest
+A|d---d---p---d-d|p---d-d-p---d-d| string and notes produced
 </pre>
-<h4>Charanga (Pachanga)</h4>
+<h4>Charanga (Pachanga) 4/4</h4>
+<p>|&#x2669;&nbsp;&#x2669;&nbsp;&#x2669;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;|&#x2669;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x2669;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;| sheet music notation</p>
 <pre>
- |1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&| how to count
- |_   _   _   _ v|_   _ v _   _ v|_   _   _   _ v|_   _ v _   _ v| _ is downstroke, v is upstroke
-A|5---5---5---5-5|5---5-5-5---5-5|5---5---5---5-5|5---5-5-5---5-5| the actual string and fret, p for pause/rest
-A|d---d---d---d-d|d---d-d-d---d-d|d---d---d---d-d|d---d-d-d---d-d| string and notes produced
+ |1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&| how to count
+ |_   _   _   _ v|_   _ v _   _ v| _ is downstroke, v is upstroke
+A|5---5---5---5-5|5---5-5-5---5-5| the actual string and fret, p for pause/rest
+A|d---d---d---d-d|d---d-d-d---d-d| string and notes produced
 </pre>
-<h4>Choro - Rio</h4>
+<h4>Choro - Rio 4/4</h4>
+<p>|&#x1D13D;&nbsp;.&#x266A;&nbsp;&#x1D13D;&nbsp;.&#x266A;&nbsp;| sheet music notation</p>
 <pre>
- |1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&| how to count
- |_.    v _.    v|_.    v _.    v|_.    v _.    v|_.    v _.    v| _ is downstroke, v is upstroke, . is prolonged duration by half
-E|0.----0-0.----0|0.----0-0.----0|0.----0-0.----0|0.----0-0.----0| the actual string and fret, p for pause/rest
-E|e.----e-e.----e|e.----e-e.----e|e.----e-e.----e|e.----e-e.----e| string and notes produced
+ |1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&| how to count
+ |_.    v _.    v|_.    v _.    v| _ is downstroke, v is upstroke, . is prolonged duration by half
+E|0.----0-0.----0|0.----0-0.----0| the actual string and fret, p for pause/rest
+E|e.----e-e.----e|e.----e-e.----e| string and notes produced
 </pre>
-<h4>Comparsa - Cuba</h4>
+<h4>Comparsa - Cuba 4/4</h4>
+<p>|&#x266A;&nbsp;.&#x1D161;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;.&#x1D161;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;| sheet music notation</p>
 <pre>
  |1-e-&-a-2-e-&-a-3-e-&-a-4-e-&-a|1-e-&-a-2-e-&-a-3-e-&-a-4-e-&-a| how to count
  |_.    v _   v   _.    v _   v  |_.    v _   v   _.    v _   v  | _ is downstroke, v is upstroke, . is prolonged duration by half
 E|1.----1-1---1---1.----1-1---1--|1.----1-1---1---1.----1-1---1--| the actual string and fret, p for pause/rest
 E|f.----f-f---f---f.----f-f---f--|f.----f-f---f---f.----f-f---f--| string and notes produced
 </pre>
-<h4>Conga - Cuba</h4>
+<h4>Conga - Cuba 4/4</h4>
+<p>|&#x2669;&nbsp;&#x2669;&nbsp;&#x2669;&nbsp;&#x2669;&nbsp;|&#x2669;&nbsp;&#x1D13E;&nbsp;&#x266A;&nbsp;&#x2669;&nbsp;&#x1D13D;&nbsp;| sheet music notation</p>
 <pre>
- |1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&| how to count
- |_   _   _   _  |_     v        |_   _   _   _  |_     v        | _ is downstroke, v is upstroke, . is prolonged duration by half
-A|3---3---3---3--|3---p-3-3---p--|3---3---3---3--|3---p-3-3---p--| the actual string and fret, p for pause/rest
-A|c---c---c---c--|c---p-c-c---p--|c---c---c---c--|c---p-c-c---p--| string and notes produced
+ |1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&| how to count
+ |_   _   _   _  |_     v        | _ is downstroke, v is upstroke, . is prolonged duration by half
+A|3---3---3---3--|3---p-3-3---p--| the actual string and fret, p for pause/rest
+A|c---c---c---c--|c---p-c-c---p--| string and notes produced
 </pre>
-<h4>Frevo - Brazil</h4>
+<h4>Frevo - Brazil 4/4</h4>
+<p>The accents are important in the row of eighth notes.</p>
+<p>|&#x266A;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;| sheet music notation</p>
 <pre>
- |1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&| how to count
- |_ v _ v _ v _ v|_ v _ v _ v _ v|_ v _ v _ v _ v|_ v _ v _ v _ v| _ is downstroke, v is upstroke, . is prolonged duration by half
- |>     >     >  |>     >     >  |>     >     >  |>     >     >  | accents
-E|0-0-0-0-0-0-0-0|0-0-0-0-0-0-0-0|0-0-0-0-0-0-0-0|0-0-0-0-0-0-0-0| the actual string and fret, p for pause/rest
-E|e-e-e-e-e-e-e-e|e-e-e-e-e-e-e-e|e-e-e-e-e-e-e-e|e-e-e-e-e-e-e-e| string and notes produced
+ |1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&| how to count
+ |_ v _ v _ v _ v|_ v _ v _ v _ v| _ is downstroke, v is upstroke, . is prolonged duration by half
+ |>     >     >  |>     >     >  | accents
+E|0-0-0-0-0-0-0-0|0-0-0-0-0-0-0-0| the actual string and fret, p for pause/rest
+E|e-e-e-e-e-e-e-e|e-e-e-e-e-e-e-e| string and notes produced
 </pre>
-<h4>Guaguanco - Cuba</h4>
+<h4>Guaguanco - Cuba 4/4</h4>
+<p>|&#x2669;&nbsp;&#x1D13E;&nbsp;&#x266A;&nbsp;&#x1D13D;&nbsp;&#x1D13E;&nbsp;&#x266A;&nbsp;|&#x1D13D;&nbsp;&#x2669;&nbsp;&#x2669;&nbsp;&#x1D13D;&nbsp;| sheet music notation</p>
 <pre>
- |1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&| how to count
- |_     v       v|    _   _      |_     v       v|    _   _      | _ is downstroke, v is upstroke, . is prolonged duration by half
-A|5---p-5-p---p-5|p---5---5---p--|5---p-5-p---p-5|p---5---5---p--| the actual string and fret, p for pause/rest
-A|d---p-d-p---p-d|p---d---d---p--|d---p-d-p---p-d|p---d---d---p--| string and notes produced
+ |1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&| how to count
+ |_     v       v|    _   _      | _ is downstroke, v is upstroke, . is prolonged duration by half
+A|5---p-5-p---p-5|p---5---5---p--| the actual string and fret, p for pause/rest
+A|d---p-d-p---p-d|p---d---d---p--| string and notes produced
 </pre>
-<h4>Guajira - Cuba</h4>
+<h4>Guajira - Cuba 4/4</h4>
+<p>|&#x2669;&nbsp;&#x2669;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;| sheet music notation</p>
 <pre>
- |1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&| how to count
- |_   _   _ v _ v|_   _   _ v _ v|_   _   _ v _ v|_   _   _ v _ v| _ is downstroke, v is upstroke, . is prolonged duration by half
-A|3---3---3-3-3-3|3---3---3-3-3-3|3---3---3-3-3-3|3---3---3-3-3-3| the actual string and fret, p for pause/rest
-A|c---c---c-c-c-c|c---c---c-c-c-c|c---c---c-c-c-c|c---c---c-c-c-c| string and notes produced
+ |1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&| how to count
+ |_   _   _ v _ v|_   _   _ v _ v| _ is downstroke, v is upstroke, . is prolonged duration by half
+A|3---3---3-3-3-3|3---3---3-3-3-3| the actual string and fret, p for pause/rest
+A|c---c---c-c-c-c|c---c---c-c-c-c| string and notes produced
 </pre>
-<h4>Guaracha</h4>
+<h4>Guaracha 4/4</h4>
+<p>|&#x2669;&nbsp;&#x2669;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;|&#x266A;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x2669;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;| sheet music notation</p>
 <pre>
- |1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&| how to count
- |_   _   _ v _ v|_ v _ v _   _ v|_   _   _ v _ v|_ v _ v _   _ v| _ is downstroke, v is upstroke, . is prolonged duration by half
-A|2---2---2-2-2-2|2-2-2-2-2---2-2|2---2---2-2-2-2|2-2-2-2-2---2-2| the actual string and fret, p for pause/rest
-A|b---b---b-b-b-b|b-b-b-b-b---b-b|b---b---b-b-b-b|b-b-b-b-b---b-b| string and notes produced
+ |1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&| how to count
+ |_   _   _ v _ v|_ v _ v _   _ v| _ is downstroke, v is upstroke, . is prolonged duration by half
+A|2---2---2-2-2-2|2-2-2-2-2---2-2| the actual string and fret, p for pause/rest
+A|b---b---b-b-b-b|b-b-b-b-b---b-b| string and notes produced
 </pre>
-<h4>Jaropa</h4>
+<h4>Jaropa 3/4</h4>
+<p>|&#x1D161;&nbsp;&#x1D161;&nbsp;&#x1D161;&nbsp;&#x1D161;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;| sheet music notation</p>
 <pre>
  |1-e-&-a-2-e-&-a-3-e-&-a|1-e-&-a-2-e-&-a-3-e-&-a| how to count
  |_ v _ v _   v   _   v  |_ v _ v _   v   _   v  | _ is downstroke, v is upstroke, . is prolonged duration by half
 A|5-5-5-5-5---5---5---5--|5-5-5-5-5---5---5---5--| the actual string and fret, p for pause/rest
 A|d-d-d-d-d---d---d---d--|d-d-d-d-d---d---d---d--| string and notes produced
 </pre>
-<h4>Mambo - Cuba</h4>
+<h4>Mambo - Cuba 4/4</h4>
+<p>|&#x1D13D;&nbsp;&#x2669;&nbsp;&#x2669;&nbsp;&#x1D13D;&nbsp;|&#x2669;&nbsp;&#x1D13E;&nbsp;&#x266A;&nbsp;&#x1D13D;&nbsp;&#x2669;&nbsp;| sheet music notation</p>
 <pre>
- |1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&| how to count
- |    _   _      |_     v     _  |    _   _      |_     v     _  | _ is downstroke, v is upstroke, . is prolonged duration by half
-E|p---3---3---p--|3---p-3-p---3--|p---3---3---p--|3---p-3-p---3--| the actual string and fret, p for pause/rest
-E|p---g---g---p--|g---p-g-p---g--|p---g---g---p--|g---p-g-p---g--| string and notes produced
+ |1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&| how to count
+ |    _   _      |_     v     _  | _ is downstroke, v is upstroke, . is prolonged duration by half
+E|p---3---3---p--|3---p-3-p---3--| the actual string and fret, p for pause/rest
+E|p---g---g---p--|g---p-g-p---g--| string and notes produced
 </pre>
-<h4>Maracatu - Brazil</h4>
+<h4>Maracatu - Brazil 4/4</h4>
+<p>|&#x2669;&nbsp;.&#x266A;&nbsp;&#x266A;&nbsp;&#x2669;&nbsp;&#x266A;&nbsp;|&#x266A;&nbsp;&#x2669;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x2669;&nbsp;&#x266A;&nbsp;| sheet music notation</p>
 <pre>
- |1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&| how to count
- |_.    v _ v   v|_ v   v _ v   v|_.    v _ v   v|_ v   v _ v   v| _ is downstroke, v is upstroke, . is prolonged duration by half
-E|5.----5-5-5---5|5-5---5-5-5---5|5.----5-5-5---5|5-5---5-5-5---5| the actual string and fret, p for pause/rest
-E|a.----a-a-a---a|a-a---a-a-a---a|a.----a-a-a---a|a-a---a-a-a---a| string and notes produced
+ |1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&| how to count
+ |_.    v _ v   v|_ v   v _ v   v| _ is downstroke, v is upstroke, . is prolonged duration by half
+E|5.----5-5-5---5|5-5---5-5-5---5| the actual string and fret, p for pause/rest
+E|a.----a-a-a---a|a-a---a-a-a---a| string and notes produced
 </pre>
-<h4>Marcha - Brazil</h4>
+<h4>Marcha - Brazil 4/4</h4>
+<p>|&#x266A;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;|&#x266A;&nbsp;&#x266A;&nbsp;&#x2669;&nbsp;&#x1D161;&nbsp;&#x1D161;&nbsp;&#x1D161;&nbsp;&#x1D161;&nbsp;&#x1D161;&nbsp;&#x1D161;&nbsp;&#x1D161;&nbsp;&#x1D161;&nbsp;| sheet music notation</p>
 <pre>
  |1-e-&-a-2-e-&-a-3-e-&-a-4-e-&-a|1-e-&-a-2-e-&-a-3-e-&-a-4-e-&-a| how to count
  |_   v   _   v   _   v   _   v  |_   v   _       _ v _ v _ v _ v| _ is downstroke, v is upstroke, . is prolonged duration by half
@@ -367,78 +412,89 @@ E|a.----a-a-a---a|a-a---a-a-a---a|a.----a-a-a---a|a-a---a-a-a---a| string and no
 E|3---3---3---3---3---3---3---3--|3---3---3-------3-3-3-3-3-3-3-3| the actual string and fret, p for pause/rest
 E|g---g---g---g---g---g---g---g--|g---g---g-------g-g-g-g-g-g-g-g| string and notes produced
 </pre>
-<h4>Merengue - Haiti</h4>
+<h4>Merengue - Haiti 4/4</h4>
+<p>|&#x2669;&nbsp;&#x1D13E;&nbsp;&#x266A;&nbsp;&#x2669;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;|&#x2669;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x2669;&nbsp;| sheet music notation</p>
 <pre>
- |1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&| how to count
- |_     v _   _ v|_   _ v _ v _  |_     v _   _ v|_   _ v _ v _  | _ is downstroke, v is upstroke, . is prolonged duration by half
-E|5---p-5-5---5-5|5---5-5-5-5-5--|5---p-5-5---5-5|5---5-5-5-5-5--| the actual string and fret, p for pause/rest
-E|a---p-a-a---a-a|a---a-a-a-a-a--|a---p-a-a---a-a|a---a-a-a-a-a--| string and notes produced
+ |1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&| how to count
+ |_     v _   _ v|_   _ v _ v _  | _ is downstroke, v is upstroke, . is prolonged duration by half
+E|5---p-5-5---5-5|5---5-5-5-5-5--| the actual string and fret, p for pause/rest
+E|a---p-a-a---a-a|a---a-a-a-a-a--| string and notes produced
 </pre>
-<h4>Montuno</h4>
+<h4>Montuno 4/4</h4>
+<p>|&#x2669;&nbsp;&#x2669;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;|&#x2669;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;| sheet music notation</p>
 <pre>
- |1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&| how to count
- |_   _   _ v _ v|_   _ v   v _ v|_   _   _ v _ v|_   _ v   v _ v| _ is downstroke, v is upstroke, . is prolonged duration by half
-A|3---3---3-3-3-3|3---3-3-3-3-3-3|3---3---3-3-3-3|3---3-3-3-3-3-3| the actual string and fret, p for pause/rest
-A|c---c---c-c-c-c|c---c-c-c-c-c-c|c---c---c-c-c-c|c---c-c-c-c-c-c| string and notes produced
+ |1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&| how to count
+ |_   _   _ v _ v|_   _ v   v _ v| _ is downstroke, v is upstroke, . is prolonged duration by half
+A|3---3---3-3-3-3|3---3-3-3-3-3-3| the actual string and fret, p for pause/rest
+A|c---c---c-c-c-c|c---c-c-c-c-c-c| string and notes produced
 </pre>
-<h4>Mozambique - Cuba</h4>
+<h4>Mozambique - Cuba 4/4</h4>
+<p>|&#x1D13D;&nbsp;&#x2669;&nbsp;&#x2669;&nbsp;&#x1D13D;&nbsp;|&#x2669;&nbsp;&#x1D13E;&nbsp;&#x266A;&nbsp;&#x1D13D;&nbsp;&#x1D13E;&nbsp;&#x266A;&nbsp;| sheet music notation</p>
 <pre>
- |1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&| how to count
- |    _   _      |_     v       v|    _   _      |_     v       v| _ is downstroke, v is upstroke, . is prolonged duration by half
-E|p---5---5---p--|5---p-5-p---p-5|p---5---5---p--|5---p-5-p---p-5| the actual string and fret, p for pause/rest
-E|p---a---a---p--|a---p-a-p---p-a|p---a---a---p--|a---p-a-p---p-a| string and notes produced
+ |1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&| how to count
+ |    _   _      |_     v       v| _ is downstroke, v is upstroke, . is prolonged duration by half
+E|p---5---5---p--|5---p-5-p---p-5| the actual string and fret, p for pause/rest
+E|p---a---a---p--|a---p-a-p---p-a| string and notes produced
 </pre>
-<h4>Pasa doble</h4>
+<h4>Pasa doble 2/4</h4>
 <p>This a first rhythm in 2/4 time signature.</p>
+<p>|&#x266A;&nbsp;&#x1D161;&nbsp;&#x1D161;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;|&#x1D13E;&nbsp;&#x266A;&nbsp;&#x1D13E;&nbsp;&#x266A;&nbsp;| sheet music notation</p>
 <pre>
  |1-e-&-a-2-e-&-a|1-e-&-a-2-e-&-a| how to count
  |_   _ v v   v  |    v       v  | _ is downstroke, v is upstroke, . is prolonged duration by half
 E|1---1-1-1---1--|p---1---p---1--| the actual string and fret, p for pause/rest
 E|f---f-f-f---f--|p---f---p---f--| string and notes produced
 </pre>
-<h4>Reggae - Jamaica</h4>
+<h4>Reggae - Jamaica 4/4</h4>
+<p>|&#x266A;&nbsp;&#x1D13E;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x1D13E;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x1D13E;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x1D13E;&nbsp;&#x266A;&nbsp;| sheet music notation</p>
 <pre>
  |1-e-&-2-e-&-3-e-&-4-e-&|1-e-&-2-e-&-3-e-&-4-e-&| how to count
  |_   v _   v _   v _   v|_   v _   v _   v _   v| _ is downstroke, v is upstroke, . is prolonged duration by half
 E|1-p-1-1-p-1-1-p-1-1-p-1|1-p-1-1-p-1-1-p-1-1-p-1| the actual string and fret, p for pause/rest
 E|f-p-f-f-p-f-f-p-f-f-p-f|f-p-f-f-p-f-f-p-f-f-p-f| string and notes produced
 </pre>
-<h4>Rhumba - Cuba</h4>
+<h4>Rhumba - Cuba 4/4</h4>
+<p>|&#x266A;&nbsp;&#x1D161;&nbsp;&#x1D161;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;| sheet music notation</p>
 <pre>
  |1-e-&-a-2-e-&-a-3-e-&-a-4-e-&-a|1-e-&-a-2-e-&-a-3-e-&-a-4-e-&-a| how to count
  |_   _ v _   _   _   _   _   _  |_   _ v _   _   _   _   _   _  | _ is downstroke, v is upstroke, . is prolonged duration by half
 E|3---3-3-3---3---3---3---3---3--|3---3-3-3---3---3---3---3---3--| the actual string and fret, p for pause/rest
 E|g---g-g-g---g---g---g---g---g--|g---g-g-g---g---g---g---g---g--| string and notes produced
 </pre>
-<h4>Samba - Brazil</h4>
+<h4>Samba - Brazil 4/4</h4>
+<p>|&#x266A;&nbsp;.&#x1D161;&nbsp;&#x266A;&nbsp;&#x1D13E;&nbsp;&#x266A;&nbsp;.&#x1D161;&nbsp;&#x266A;&nbsp;&#x1D13E;&nbsp;| sheet music notation</p>
 <pre>
  |1-e-&-a-2-e-&-a-3-e-&-a-4-e-&-a|1-e-&-a-2-e-&-a-3-e-&-a-4-e-&-a| how to count
  |_.    v _       _.    v _      |_.    v _       _.    v _      | _ is downstroke, v is upstroke, . is prolonged duration by half
 A|3.----3-3---p---3.----3-3---p--|3.----3-3---p---3.----3-3---p--| the actual string and fret, p for pause/rest
 A|c.----c-c---p---c.----c-c---p--|c.----c-c---p---c.----c-c---p--| string and notes produced
 </pre>
-<h4>Samba cruzado - Brazil</h4>
+<h4>Samba cruzado - Brazil 4/4</h4>
+<p>|&#x1D13E;&nbsp;&#x266A;&nbsp;&#x1D13E;&nbsp;&#x266A;&nbsp;&#x1D13E;&nbsp;&#x266A;&nbsp;&#x2669;&nbsp;|&#x2669;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x1D13E;&nbsp;&#x266A;&nbsp;&#x1D13E;&nbsp;&#x266A;&nbsp;| sheet music notation</p>
 <pre>
- |1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&| how to count
- |  v   v   v _  |_   _ v   v   v|  v   v   v _  |_   _ v   v   v| _ is downstroke, v is upstroke, . is prolonged duration by half
-A|p-3-p-3-p-3-3--|3---3-3-p-3-p-3|p-3-p-3-p-3-3--|3---3-3-p-3-p-3| the actual string and fret, p for pause/rest
-A|p-c-p-c-p-c-c--|c---c-c-p-c-p-c|p-c-p-c-p-c-c--|c---c-c-p-c-p-c| string and notes produced
+ |1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&| how to count
+ |  v   v   v _  |_   _ v   v   v| _ is downstroke, v is upstroke, . is prolonged duration by half
+A|p-3-p-3-p-3-3--|3---3-3-p-3-p-3| the actual string and fret, p for pause/rest
+A|p-c-p-c-p-c-c--|c---c-c-p-c-p-c| string and notes produced
 </pre>
-<h4>Samba marcha - Brazil</h4>
+<h4>Samba marcha - Brazil 4/4</h4>
+<p>|&#x2669;&nbsp;&#x2669;&nbsp;&#x2669;&nbsp;&#x1D13E;&nbsp;&#x266A;&nbsp;|&#x1D13E;&nbsp;&#x266A;&nbsp;&#x1D13E;&nbsp;&#x266A;&nbsp;&#x1D13E;&nbsp;&#x266A;&nbsp;&#x2669;&nbsp;| sheet music notation</p>
 <pre>
- |1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&| how to count
- |_   _   _     v|  v   v   v _  |_   _   _     v|  v   v   v _  | _ is downstroke, v is upstroke, . is prolonged duration by half
-E|0---0---0---p-0|p-0-p-0-p-0-0--|0---0---0---p-0|p-0-p-0-p-0-0--| the actual string and fret, p for pause/rest
-E|e---e---e---p-e|p-e-p-e-p-e-e--|e---e---e---p-e|p-e-p-e-p-e-e--| string and notes produced
+ |1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&| how to count
+ |_   _   _     v|  v   v   v _  | _ is downstroke, v is upstroke, . is prolonged duration by half
+E|0---0---0---p-0|p-0-p-0-p-0-0--| the actual string and fret, p for pause/rest
+E|e---e---e---p-e|p-e-p-e-p-e-e--| string and notes produced
 </pre>
-<h4>Samba de partido alta - Brazil</h4>
+<h4>Samba de partido alta - Brazil 4/4</h4>
+<p>|&#x1D13E;&nbsp;&#x266A;&nbsp;&#x1D13D;&nbsp;&#x2669;&nbsp;&#x2669;&nbsp;|&#x2669;&nbsp;&#x2669;&nbsp;&#x1D13E;&nbsp;&#x2669;&nbsp;&#x266A;&nbsp;| sheet music notation</p>
 <pre>
- |1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&| how to count
- |  v     _   _  |_   _     v   v|  v     _   _  |_   _     v   v| _ is downstroke, v is upstroke, . is prolonged duration by half
-E|p-0-p---0---0--|0---0---p-0---0|p-0-p---0---0--|0---0---p-0---0| the actual string and fret, p for pause/rest
-E|p-e-p---e---e--|e---e---p-e---e|p-e-p---e---e--|e---e---p-e---e| string and notes produced
+ |1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&| how to count
+ |  v     _   _  |_   _     v   v| _ is downstroke, v is upstroke, . is prolonged duration by half
+E|p-0-p---0---0--|0---0---p-0---0| the actual string and fret, p for pause/rest
+E|p-e-p---e---e--|e---e---p-e---e| string and notes produced
 </pre>
 <h4>Samba 3/4 - Brazil</h4>
+<p>|&#x266A;&nbsp;&#x266A;&nbsp;&#x1D13F;&nbsp;&#x266A;&nbsp;&#x1D161;&nbsp;&#x1D13D;&nbsp;| sheet music notation</p>
 <pre>
  |1-e-&-a-2-e-&-a-3-e-&-a|1-e-&-a-2-e-&-a-3-e-&-a| how to count
  |_   v     v   v        |_   v     v   v        | _ is downstroke, v is upstroke, . is prolonged duration by half
@@ -446,42 +502,48 @@ E|5---5---p-5---5-p------|5---5---p-5---5-p------| the actual string and fret, p
 E|a---a---p-a---a-p------|a---a---p-a---a-p------| string and notes produced
 </pre>
 <h4>Samba 7/4 - Brazil</h4>
+<p>|&#x2669;&nbsp;&#x2669;&nbsp;&#x2669;&nbsp;&#x1D13E;&nbsp;&#x266A;&nbsp;&#x1D13E;&nbsp;&#x266A;&nbsp;&#x1D13E;&nbsp;&#x266A;&nbsp;&#x1D13D;&nbsp;| sheet music notation</p>
 <pre>
  |1-&-2-&-3-&-4-&-5-&-6-&-7-&|1-&-2-&-3-&-4-&-5-&-6-&-7-&| how to count
  |_   _   _     v   v   v    |_   _   _     v   v   v    | _ is downstroke, v is upstroke, . is prolonged duration by half
 E|3---3---3---p-3-p-3-p-3-p--|3---3---3---p-3-p-3-p-3-p--| the actual string and fret, p for pause/rest
 E|g---g---g---p-g-p-g-p-g-p--|g---g---g---p-g-p-g-p-g-p--| string and notes produced
 </pre>
-<h4>Songo - Cuba</h4>
+<h4>Songo - Cuba 4/4</h4>
+<p>|&#x2669;&nbsp;&#x2669;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x1D13E;&nbsp;&#x266A;&nbsp;|&#x266A;&nbsp;&#x266A;&nbsp;&#x2669;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x1D13E;&nbsp;&#x266A;&nbsp;| sheet music notation</p>
 <pre>
- |1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&| how to count
- |_   _   _ v   v|_ v _   _ v   v|_   _   _ v   v|_ v _   _ v   v| _ is downstroke, v is upstroke, . is prolonged duration by half
-E|0---0---0-0-p-0|0-0-0---0-0-p-0|0---0---0-0-p-0|0-0-0---0-0-p-0| the actual string and fret, p for pause/rest
-E|e---e---e-e-p-e|e-e-e---e-e-p-e|e---e---e-e-p-e|e-e-e---e-e-p-e| string and notes produced
+ |1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&| how to count
+ |_   _   _ v   v|_ v _   _ v   v| _ is downstroke, v is upstroke, . is prolonged duration by half
+E|0---0---0-0-p-0|0-0-0---0-0-p-0| the actual string and fret, p for pause/rest
+E|e---e---e-e-p-e|e-e-e---e-e-p-e| string and notes produced
 </pre>
-<h4>Spanish tango</h4>
+<h4>Spanish tango 2/4</h4>
+<p>|&#x266A;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;| sheet music notation</p>
 <pre>
- |1-e-&-2-&|1-e-&-2-&|1-e-&-2-&|1-e-&-2-&| how to count
- |_ v v _ v|_ v v _ v|_ v v _ v|_ v v _ v| _ is downstroke, v is upstroke, . is prolonged duration by half
-E|3-3-3-3-3|3-3-3-3-3|3-3-3-3-3|3-3-3-3-3| the actual string and fret, p for pause/rest
-E|g-g-g-g-g|g-g-g-g-g|g-g-g-g-g|g-g-g-g-g| string and notes produced
+ |1-e-&-2-&|1-e-&-2-&| how to count
+ |_ v v _ v|_ v v _ v| _ is downstroke, v is upstroke, . is prolonged duration by half
+E|3-3-3-3-3|3-3-3-3-3| the actual string and fret, p for pause/rest
+E|g-g-g-g-g|g-g-g-g-g| string and notes produced
 </pre>
-<h4>Tango - Argentina</h4>
+<h4>Tango - Argentina 4/4</h4>
+<p>|&#x2669;&nbsp;&#x2669;&nbsp;&#x2669;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;| sheet music notation</p>
 <pre>
- |1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&| how to count
- |_   _   _   _ v|_   _   _   _ v|_   _   _   _ v|_   _   _   _ v| _ is downstroke, v is upstroke, . is prolonged duration by half
-E|3---3---3---3-3|3---3---3---3-3|3---3---3---3-3|3---3---3---3-3| the actual string and fret, p for pause/rest
-E|g---g---g---g-g|g---g---g---g-g|g---g---g---g-g|g---g---g---g-g| string and notes produced
+ |1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&| how to count
+ |_   _   _   _ v|_   _   _   _ v| _ is downstroke, v is upstroke, . is prolonged duration by half
+E|3---3---3---3-3|3---3---3---3-3| the actual string and fret, p for pause/rest
+E|g---g---g---g-g|g---g---g---g-g| string and notes produced
 </pre>
-<h4>Rock</h4>
+<h4>Rock 4/4</h4>
+<p>|&#x2669;&nbsp;&#x2669;&nbsp;&#x2669;&nbsp;&#x2669;&nbsp;| sheet music notation</p>
 <pre>
- |1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&| how to count
- |_   _   _   _  |_   _   _   _  |_   _   _   _  |_   _   _   _  | _ is downstroke, v is upstroke, . is prolonged duration by half
- |>   >   >   >  |>   >   >   >  |>   >   >   >  |>   >   >   >  | accents
-E|5---5---5---5--|5---5---5---5--|5---5---5---5--|5---5---5---5--| the actual string and fret, p for pause/rest
-E|a---a---a---a--|a---a---a---a--|a---a---a---a--|a---a---a---a--| string and notes produced
+ |1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&| how to count
+ |_   _   _   _  |_   _   _   _  | _ is downstroke, v is upstroke, . is prolonged duration by half
+ |>   >   >   >  |>   >   >   >  | accents
+E|5---5---5---5--|5---5---5---5--| the actual string and fret, p for pause/rest
+E|a---a---a---a--|a---a---a---a--| string and notes produced
 </pre>
-<h4>Bunny hop</h4>
+<h4>Bunny hop 4/4</h4>
+<p>|&#x2669;&nbsp;&#x266A;&nbsp;.&#x266A;&nbsp;&#x266A;&nbsp;&#x2669;&nbsp;&#x266A;&nbsp;.&#x266A;&nbsp;|&#x1D13C;&nbsp;&#x1D13C;&nbsp;|&#x1D13C;&nbsp;&#x1D13C;&nbsp;|&#x2669;&nbsp;&#x2669;&nbsp;&#x2669;&nbsp;&#x1D13D;&nbsp;| sheet music notation</p>
 <pre>
  |1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&| how to count
  |_   _ v _   _ v|               |               |_   _   _      | _ is downstroke, v is upstroke, . is prolonged duration by half
@@ -489,54 +551,59 @@ E|a---a---a---a--|a---a---a---a--|a---a---a---a--|a---a---a---a--| string and no
 E|3---3.3-3---3.3|p--------------|p--------------|3---3---3---p--| the actual string and fret, p for pause/rest
 E|g---g-g-g---g.g|p--------------|p--------------|g---g---g---p--| string and notes produced
 </pre>
-<h4>Charleston</h4>
+<h4>Charleston 4/4</h4>
+<p>|&#x2669;&nbsp;&#x1D13E;&nbsp;&#x266A;&nbsp;&#x1D13C;&nbsp;| sheet music notation</p>
 <pre>
- |1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&| how to count
- |_     v        |_     v        |_     v        |_     v        | _ is downstroke, v is upstroke, . is prolonged duration by half
-A|3---p-3-p------|3---p-3-p------|3---p-3-p------|3---p-3-p------| the actual string and fret, p for pause/rest
-A|c---p-c-p------|c---p-c-p------|c---p-c-p------|c---p-c-p------| string and notes produced
+ |1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&| how to count
+ |_     v        |_     v        | _ is downstroke, v is upstroke, . is prolonged duration by half
+A|3---p-3-p------|3---p-3-p------| the actual string and fret, p for pause/rest
+A|c---p-c-p------|c---p-c-p------| string and notes produced
 </pre>
-<h4>Greek</h4>
+<h4>Greek 7/8</h4>
 <p>This a first 7/8 rhythm, thus the 8/8 is missing.</p>
+<p>|&#x266A;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;| sheet music notation</p>
 <pre>
- |1-&-2-&-3-&-4|1-&-2-&-3-&-4|1-&-2-&-3-&-4|1-&-2-&-3-&-4| how to count
- |_ _ _ _ _ _ _|_ _ _ _ _ _ _|_ _ _ _ _ _ _|_ _ _ _ _ _ _| _ is downstroke, v is upstroke, . is prolonged duration by half
- |>     >   >  |>     >   >  |>     >   >  |>     >   >  | accents
-A|2-2-2-2-2-2-2|2-2-2-2-2-2-2|2-2-2-2-2-2-2|2-2-2-2-2-2-2| the actual string and fret, p for pause/rest
-A|b-b-b-b-b-b-b|b-b-b-b-b-b-b|b-b-b-b-b-b-b|b-b-b-b-b-b-b| string and notes produced
+ |1-&-2-&-3-&-4|1-&-2-&-3-&-4| how to count
+ |_ _ _ _ _ _ _|_ _ _ _ _ _ _| _ is downstroke, v is upstroke, . is prolonged duration by half
+ |>     >   >  |>     >   >  | accents
+A|2-2-2-2-2-2-2|2-2-2-2-2-2-2| the actual string and fret, p for pause/rest
+A|b-b-b-b-b-b-b|b-b-b-b-b-b-b| string and notes produced
 </pre>
-<h4>Hora</h4>
+<h4>Hora 4/4</h4>
+<p>|&#x2669;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x1D13E;&nbsp;&#x266A;&nbsp;&#x2669;&nbsp;| sheet music notation</p>
 <pre>
- |1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&| how to count
- |_   _ v   v _  |_   _ v   v _  |_   _ v   v _  |_   _ v   v _  | _ is downstroke, v is upstroke, . is prolonged duration by half
- |>              |>              |>              |>              | accents
-E|0---0-0-p-0-0--|5---5-5-p-5-5--|0---0-0-p-0-0--|5---5-5-p-5-5--| the actual string and fret, p for pause/rest
-E|e---e-e-p-e-e--|a---a-a-p-a-a--|e---e-e-p-e-e--|a---a-a-p-a-a--| string and notes produced
+ |1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&| how to count
+ |_   _ v   v _  |_   _ v   v _  | _ is downstroke, v is upstroke, . is prolonged duration by half
+ |>              |>              | accents
+E|0---0-0-p-0-0--|5---5-5-p-5-5--| the actual string and fret, p for pause/rest
+E|e---e-e-p-e-e--|a---a-a-p-a-a--| string and notes produced
 </pre>
-<h4>Irish jig</h4>
+<h4>Irish jig 6/8</h4>
+<p>|&#x2669;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;| sheet music notation</p>
 <pre>
- |1-&-2-&-3-&|1-&-2-&-3-&|1-&-2-&-3-&|1-&-2-&-3-&| how to count
- |_   _ _ _ _|_   _ _ _ _|_   _ _ _ _|_   _ _ _ _| _ is downstroke, v is upstroke, . is prolonged duration by half
-E|3---3-3-3-3|3---3-3-3-3|3---3-3-3-3|3---3-3-3-3| the actual string and fret, p for pause/rest
-E|g---g-g-g-g|g---g-g-g-g|g---g-g-g-g|g---g-g-g-g| string and notes produced
+ |1-&-2-&-3-&|1-&-2-&-3-&| how to count
+ |_   _ _ _ _|_   _ _ _ _| _ is downstroke, v is upstroke, . is prolonged duration by half
+E|3---3-3-3-3|3---3-3-3-3| the actual string and fret, p for pause/rest
+E|g---g-g-g-g|g---g-g-g-g| string and notes produced
 </pre>
-<h4>Polka</h4>
+<h4>Polka 4/4</h4>
+<p>|&#x1D13E;&nbsp;&#x266A;&nbsp;&#x1D13E;&nbsp;&#x266A;&nbsp;&#x1D13E;&nbsp;&#x266A;&nbsp;&#x1D13E;&nbsp;&#x266A;&nbsp;| sheet music notation</p>
 <pre>
- |1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&| how to count
- |  v   v   v   v|  v   v   v   v|  v   v   v   v|  v   v   v   v| _ is downstroke, v is upstroke, . is prolonged duration by half
-E|p-3-p-3-p-3-p-3|p-3-p-3-p-3-p-3|p-3-p-3-p-3-p-3|p-3-p-3-p-3-p-3| the actual string and fret, p for pause/rest
-E|p-a-p-a-p-a-p-a|p-a-p-a-p-a-p-a|p-a-p-a-p-a-p-a|p-a-p-a-p-a-p-a| string and notes produced
+ |1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&| how to count
+ |  v   v   v   v|  v   v   v   v| _ is downstroke, v is upstroke, . is prolonged duration by half
+E|p-3-p-3-p-3-p-3|p-3-p-3-p-3-p-3| the actual string and fret, p for pause/rest
+E|p-a-p-a-p-a-p-a|p-a-p-a-p-a-p-a| string and notes produced
 </pre>
-<h4>Can-can</h4>
+<h4>Can-can 2/4</h4>
+<p>|&#x1D13E;&nbsp;&#x266A;&nbsp;&#x1D13E;&nbsp;&#x266A;&nbsp;| sheet music notation</p>
 <pre>
- |1-&-2-&|1-&-2-&|1-&-2-&|1-&-2-&| how to count
- |_ v _ v|_ v _ v|_ v _ v|_ v _ v| _ is downstroke, v is upstroke, . is prolonged duration by half
-E|x-3-x-3|-------|x-3-x-3|-------| the actual string and fret, p for pause/rest, x for left hand muting
-A|-------|x-5-x-5|-------|x-5-x-5| 
-E|x-g-x-g|-------|x-g-x-g|-------| string and notes produced
-A|-------|x-5-x-5|-------|x-5-x-5| 
+ |1-&-2-&|1-&-2-&| how to count
+ |_ v _ v|_ v _ v| _ is downstroke, v is upstroke, . is prolonged duration by half
+D|x-5-x-5|x-0-x-0| the actual string and fret, p for pause/rest, x for left hand muting
+D|x-g-x-g|x-d-x-d| string and notes produced
 </pre>
-<h4>Reel</h4>
+<h4>Reel 4/4</h4>
+<p>|&#x266A;&nbsp;&#x1D13E;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x1D13E;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x1D13E;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x1D13E;&nbsp;&#x266A;&nbsp;| sheet music notation</p>
 <pre>
  |1-e-&-2-e-&-3-e-&-4-e-&|1-e-&-2-e-&-3-e-&-4-e-&| how to count
  |_     _     _     _    |_     _     _     _    | _ is downstroke, v is upstroke, . is prolonged duration by half
@@ -544,15 +611,17 @@ A|-------|x-5-x-5|-------|x-5-x-5|
 E|0-p-0-0-p-0-0-p-0-0-p-0|0-p-0-0-p-0-0-p-0-0-p-0| the actual string and fret, p for pause/rest, x for left hand muting
 E|e-p-e-e-p-e-e-p-e-e-p-e|e-p-e-e-p-e-e-p-e-e-p-e| string and notes produced
 </pre>
-<h4>Sher</h4>
+<h4>Sher 2/4</h4>
+<p>|&#x1D13E;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x1D161;&nbsp;&#x1D161;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;| sheet music notation</p>
 <pre>
- |1-&-2-&|1-e-&-a-2-e-&-a|1-&-2-&|1-e-&-a-2-e-&-a| how to count
- |  v   v|    _ v _   v  |  v   v|    _ v _   v  | _ is downstroke, v is upstroke, . is prolonged duration by half
- |  >   >|    >   >      |  >   >|    >   >      | accents
-A|p-5-p-5|p---5-5-5---5--|p-5-p-5|p---5-5-5---5--| the actual string and fret, p for pause/rest, x for left hand muting
-A|p-d-p-d|p---d-d-d---d--|p-d-p-d|p---d-d-d---d--| string and notes produced
+ |1-&-2-&|1-e-&-a-2-e-&-a| how to count
+ |  v   v|    _ v _   v  | _ is downstroke, v is upstroke, . is prolonged duration by half
+ |  >   >|    >   >      | accents
+A|p-5-p-5|p---5-5-5---5--| the actual string and fret, p for pause/rest, x for left hand muting
+A|p-d-p-d|p---d-d-d---d--| string and notes produced
 </pre>
-<h4>Turkish</h4>
+<h4>Turkish 5/4</h4>
+<p>|&#x2669;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x2669;&nbsp;&#x2669;&nbsp;#x266A;&nbsp;#x266A;&nbsp;#x266A;&nbsp;| sheet music notation</p>
 <pre>
  |1-e-&-2-e-&-3-e-&-4-e-&|1-e-&-2-e-&-3-e-&-4-e-&| how to count
  |_     _ v _ _     _ v _|_     _ v _ _     _ v _| _ is downstroke, v is upstroke, . is prolonged duration by half
@@ -560,33 +629,52 @@ A|p-d-p-d|p---d-d-d---d--|p-d-p-d|p---d-d-d---d--| string and notes produced
 A|3-----3-3-3-3-----3-3-3|8-----8-8-8-8-----8-8-8| the actual string and fret, p for pause/rest, x for left hand muting
 A|c-----c-c-c-c-----c-c-c|f-----f-f-f-f-----f-f-f| string and notes produced
 </pre>
-<h4>Two step</h4>
+<h4>Two step 4/4</h4>
+<p>|&#x2669;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x2669;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;| sheet music notation</p>
 <pre>
- |1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&| how to count
- |_   _ v _   _ v|_   _ v _   _ v|_   _ v _   _ v|_   _ v _   _ v| _ is downstroke, v is upstroke, . is prolonged duration by half
-A|5---5-5-5---5-5|---------------|5---5-5-5---5-5|---------------| the actual string and fret, p for pause/rest, x for left hand muting
-D|---------------|5---5-5-5---5-5|---------------|5---5-5-5---5-5|
-A|d---d-d-d---d-d|---------------|d---d-d-d---d-d|---------------| string and notes produced
-D|---------------|g---g-g-g---g-g|---------------|g---g-g-g---g-g| 
+ |1-&-2-&-3-&-4-&|1-&-2-&-3-&-4-&| how to count
+ |_   _ v _   _ v|_   _ v _   _ v| _ is downstroke, v is upstroke, . is prolonged duration by half
+D|0---0-0-0---0-0|5---5-5-5---5-5| the actual string and fret, p for pause/rest, x for left hand muting
+D|d---d-d-d---d-d|g---g-g-g---g-g| string and notes produced
 </pre>
-<h4>Straightwaltz</h4>
+<h4>Straightwaltz 3/4</h4>
+<p>|&#x1D13D;&nbsp;&#x2669;&nbsp;&#x2669;&nbsp;| sheet music notation</p>
 <pre>
- |1-&-2-&-3-&|1-&-2-&-3-&|1-&-2-&-3-&|1-&-2-&-3-&| how to count
- |    _   _  |    _   _  |    _   _  |    _   _  | _ is downstroke, v is upstroke, . is prolonged duration by half
-A|p---3---3--|-----------|p---3---3--|-----------| the actual string and fret, p for pause/rest, x for left hand muting
-D|-----------|p---5---5--|-----------|p---5---5--|
-A|p---c---c--|-----------|p---c---c--|-----------| string and notes produced
-D|-----------|p---g---g--|-----------|p---g---g--|
+ |1-&-2-&-3-&|1-&-2-&-3-&| how to count
+ |    _   _  |    _   _  | _ is downstroke, v is upstroke, . is prolonged duration by half
+E|p---8---8--|p---3---3--| the actual string and fret, p for pause/rest, x for left hand muting
+E|p---c---c--|p---g---g--| string and notes produced
 </pre>
-<h4>Viennesewaltz</h4>
+<h4>Viennesewaltz 3/4</h4>
+<p>|&#x266A;&nbsp;&#x2669;&nbsp;.&#x2669;&nbsp;| sheet music notation</p>
 <pre>
- |1-&-2-&-3-&|1-&-2-&-3-&|1-&-2-&-3-&|1-&-2-&-3-&| how to count
- |_ v     _  |_ v     _  |_ v     _  |_ v     _  | _ is downstroke, v is upstroke, . is prolonged duration by half
-A|3-3.----3--|3-3.----3--|3-3.----3--|3-3.----3--| the actual string and fret, p for pause/rest, x for left hand muting
-A|c-c.----c--|c-c.----c--|c-c.----c--|c-c.----c--| string and notes produced
+ |1-&-2-&-3-&|1-&-2-&-3-&| how to count
+ |_ v     _  |_ v     _  | _ is downstroke, v is upstroke, . is prolonged duration by half
+A|3-3.----3--|3-3.----3--| the actual string and fret, p for pause/rest, x for left hand muting
+A|c-c.----c--|c-c.----c--| string and notes produced
+</pre>
+<h4>Odd time 5/4</h4>
+<p>You can count this one as 3 + 2.</p>
+<p>|&#x266A;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x2669;&nbsp;&#x2669;&nbsp;| sheet music notation</p>
+<pre>
+ |1-&-2-&-3-&-4-&-5-&|1-&-2-&-3-&-4-&-5-&| how to count
+ |_ v _ v _ v _   _  |_ v _ v _ v _   _  | _ is downstroke, v is upstroke, . is prolonged duration by half
+ |>   >   >   >      |>   >   >   >      | accents
+E|3-3-3-3-3-3-1---1--|3-3-3-3-3-3-1---1--| the actual string and fret, p for pause/rest, x for left hand muting
+E|g-g-g-g-g-g-f---f--|g-g-g-g-g-g-f---f--| string and notes produced
+</pre>
+<h4>Odd time 7/4</h4>
+<p>This one can be counted as 3 + 4.</p>
+<p>|&#x2669;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x2669;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;| sheet music notation</p>
+<pre>
+ |1-&-2-&-3-&-4-&-5-&-6-&-7-&|1-&-2-&-3-&-4-&-5-&-6-&-7-&| how to count
+ |_   _ v   v _   _ v _ v _ v|_   _ v   v _   _ v _ v _ v| _ is downstroke, v is upstroke, . is prolonged duration by half
+A|5---5-5-5-5-5---5-5-5-5-5-5|5---5-5-5-5-5---5-5-5-5-5-5| the actual string and fret, p for pause/rest, x for left hand muting
+A|d---d-d-d-d-d---d-d-d-d-d-d|d---d-d-d-d-d---d-d-d-d-d-d| string and notes produced
 </pre>
 <h4>Odd time 15/4</h4>
 <p>It's best to count the example below as chunks of 4 + 4 + 4 + 3.</p>
+<p>|&#x2669;&nbsp;&#x266A;&nbsp;.&#x1D161;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x2669;&nbsp;&#x2669;&nbsp;&#x266A;&nbsp;.&#x1D161;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x2669;&nbsp;&#x2669;&nbsp;&#x266A;&nbsp;.&#x1D161;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x2669;&nbsp;&#x2669;&nbsp;&#x2669;&nbsp;&#x2669;&nbsp;| sheet music notation</p>
 <pre>
  |1-&-2-&-3-&-4-&-1-&-2-&-3-&-4-&-1-&-2-&-3-&-4-&-1-&-2-&-3-&| how to count
  |_   _ v _ v _   _   _ v _ v _   _   _ v _ v _   _   _   _  | _ is downstroke, v is upstroke, . is prolonged duration by half
@@ -595,6 +683,7 @@ E|e---e.e-e-e-e---e---e.e-e-e-e---e---e.e-e-e-e---e---e---e--| string and notes 
 </pre>
 <h4>Odd time 15/8</h4>
 <p>It's best to count the example below as chunks of 3 + 3 + 4 + 3 + 2.</p>
+<p>|&#x266A;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;| sheet music notation</p>
 <pre>
  |1-&-2-&-3-&-4-&-1-&-2-&-3-&-4| how to count
  |_ _ _ _ _ _ _ _ _ _ _ _ _ _ _| _ is downstroke, v is upstroke, . is prolonged duration by half
@@ -604,6 +693,7 @@ E|a-a-a-a-a-a-a-a-a-a-a-a-a-a-a| string and notes produced
 </pre>
 <h4>Odd time 11/4</h4>
 <p>It's best to count the example below as chunks of 4 + 4 + 3.</p>
+<p>|&#x266A;&nbsp;.&#x1D161;&nbsp;&#x1D161;&nbsp;&#x1D161;&nbsp;&#x266A;&nbsp;&#x1D161;&nbsp;&#x1D161;&nbsp;&#x1D13F;&nbsp;&#x1D161;&nbsp;&#x1D161;&nbsp;&#x1D161;&nbsp;&#x1D161;&nbsp;&#x1D161;&nbsp;&#x266A;&nbsp;.&#x1D161;&nbsp;&#x1D161;&nbsp;&#x1D161;&nbsp;&#x266A;&nbsp;&#x1D161;&nbsp;&#x1D161;&nbsp;&#x1D13F;&nbsp;&#x1D161;&nbsp;&#x1D161;&nbsp;&#x1D161;&nbsp;&#x1D161;&nbsp;&#x1D161;&nbsp;&#x2669;&nbsp;&#x2669;&nbsp;&#x2669;&nbsp;| sheet music notation</p>
 <pre>
  |1-e-&-a-2-e-&-a-3-e-&-a-4-e-&-a-1-e-&-a-2-e-&-a-3-e-&-a-4-e-&-a-1-e-&-a-2-e-&-a-3-e-&-a| how to count
  |_     v _ v   _ _ v   v _ v _ v _ v     _ v   _ _ v   v _ v _ v _       _       _      | _ is downstroke, v is upstroke, . is prolonged duration by half
@@ -613,6 +703,7 @@ E|e.----e-e-e---e-e-e-p-e-e-e-e-e-e.----e-e-e---e-e-e-p-e-e-e-e-e-e-------e-----
 </pre>
 <h4>Odd time 11/8</h4>
 <p>It's best to count the example below as chunks 3 + 3 + 3 + 2.</p>
+<p>|&#x266A;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;&#x266A;&nbsp;| sheet music notation</p>
 <pre>
  |1-&-2-&-3-&-4-&-1-&-2|1-&-2-&-3-&-4-&-1-&-2| how to count
  |_ _ _ _ _ _ _ _ _ _ _|_ _ _ _ _ _ _ _ _ _ _| _ is downstroke, v is upstroke, . is prolonged duration by half
@@ -759,6 +850,17 @@ E|-------f#/gb-------g#/ab----a#/bb-------------c#/db----d#/eb----------f#/gb---
 |0~~~0~0~-----------------------|0~~~0~0~-----------------------|0~~~0~0~-----------------------|0~~~0~0~-----------------------| play the first, third and fourth fourths of the first beat every bar
 </pre>
 <p>Once you done with the first beat, shift the same exercises to the remaining beats. Even better, cross the beat boundaries.</p>
+<p>Here are all the sixteenth note exercises succintly combined.</p>
+<pre>
+|1-e-&-a-2-e-&-a-3-e-&-a-4-e-&-a|1-e-&-a-2-e-&-a-3-e-&-a-4-e-&-a|1-e-&-a-2-e-&-a-3-e-&-a-4-e-&-a|1-e-&-a-2-e-&-a-3-e-&-a-4-e-&-a|
+|0~0~0~0~-----------------------|--------0~0~0~0~---------------|----------------0~0~0~0--------|------------------------0~0~0~0|
+|0~~~~~~------------------------|--0~~~~------------------------|----0~~------------------------|------0~-----------------------|
+|0~0~~~~------------------------|--0~0~~------------------------|----0~0~-----------------------|0~~~0~~------------------------|
+|--0~~~0~-----------------------|0~~~~~0~-----------------------|
+|0~0~0~~------------------------|--0~0~0~-----------------------|0~0~~~0~-----------------------|0~~~0~0~-----------------------|
+</pre>
+<p>Similarly, you can create your own basic sets of exercises for quintuplets, sextuplets, septuplets or any tuplets you wish. Now, these are realy good as basic exercises, but the real rhythms are often a combination of different subdivisions. It is not possible nor practical trying to enumerate and list those. Instead, I recommend you to use a rhythm generator and practice each generated rhythm deliberately and to your own satisfaction. You can find the Songanalyzer rhythm generator below, in Resources. I hope it will serve you well.</p>
 <h3>Resources</h3>
+<p><a href="https://www.amazon.com/Rhythm-Guitar-Encyclopedia-Over-Rhythms/dp/0739026194">Rhythm Guitar Encyclopedia</a></p>
 <p><a href="http://www.learningjazzstandards.com">Learning Jazz Standards</a></p>
 <p><a href="http://songanalyzer.dredwerkz.cz">Songanalyzer</a></p>
